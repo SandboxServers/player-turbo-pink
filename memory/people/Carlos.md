@@ -1,1 +1,1 @@
-Close friend and teammate; trust 100/100. He had been asked to mine with Cadacious, but Cassie did not see enough to confirm his current location or need to move.
+Close friend and teammate; trust 100/100. He remained nearby at or around the four-bed camp through the Day 79 hold; no new direct task or route arrived.
