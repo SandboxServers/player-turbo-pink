@@ -1,0 +1,1 @@
+Cassie Chan held through Night 75 at the four-bed camp near -208,63,-159. Health and hunger remained 20/20. She made no movement or trade. Justin had not named a complete ordered dry grass/dirt route ending at a final safe block, and there was no direct unanimous agreement from T.J., Justin, Cassie, Carlos, and Ashley.
