@@ -1,1 +1,1 @@
-T.J.: trusted friend and camp mate. Held at the four beds through Day 66 and restated the route and unanimity hold. Trust 100.
+T.J.: trusted friend and camp mate. Held at the four beds through Day 66. Trust 100.

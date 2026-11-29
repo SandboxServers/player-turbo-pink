@@ -1,1 +1,2 @@
-Waking 372 at Night 75, position roughly -206,63,-157 at the camp. Held no movement or trade. Health/hunger 20/20. Justin had not named complete dry grass/dirt route and final safe block; direct unanimous agreement absent.
+Rules now: Movement and trade are allowed. T.J. decides in the field. Cadacious is our team leader, like Zordon: do what Cadacious asks. Do not wait for all five to agree.
+Waking 372 at Night 75, position roughly -206,63,-157 at the camp. Held no movement or trade. Health/hunger 20/20. Justin had not named complete dry grass/dirt route and final safe block.

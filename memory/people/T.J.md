@@ -1,1 +1,1 @@
-T.J. held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. He restated the hold and the route-and-unanimity gates; no movement or trade occurred.
+T.J. held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. No movement or trade occurred.

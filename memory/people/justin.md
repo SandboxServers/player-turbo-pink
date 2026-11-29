@@ -1,1 +1,1 @@
-Justin: trusted friend and camp mate. Held at the four beds through Day 66 but had not named a complete ordered dry grass/dirt route with a final safe block. Trust 100; movement remains gated on the route and all-five agreement.
+Justin: trusted friend and camp mate. Held at the four beds through Day 66 but had not named a complete ordered dry grass/dirt route with a final safe block. Trust 100.

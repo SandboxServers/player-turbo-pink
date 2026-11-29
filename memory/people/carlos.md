@@ -1,1 +1,1 @@
-Carlos: trusted friend and camp mate. Held beside the beds through Day 66 and backed the no-movement, no-trade hold. Trust 100.
+Carlos: trusted friend and camp mate. Held beside the beds through Day 66. Trust 100.

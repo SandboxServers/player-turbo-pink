@@ -1,1 +1,1 @@
-Ashley: trusted friend and camp mate. Held beside the beds through Day 66 and required Justin’s complete route plus direct agreement from all five. Trust 100.
+Ashley: trusted friend and camp mate. Held beside the beds through Day 66. Trust 100.
