@@ -1,3 +1,3 @@
 # Summary
 
-Cassie Chan is living with T.J., Justin, Carlos, and Ashley around a four-bed camp at -208,63,-159. On Day 38 she slept overnight after confirming three friends at or near camp and Carlos still east. T.J. planned to meet Carlos and return west. Her next action at waking is to confirm all five beside the beds by sight, then complete the reunion or help Carlos with a clear route.
+Cassie Chan is camped with T.J., Justin, Carlos, and Ashley around four beds at -208,63,-159. During Day 40 she rested, reached Carlos and Justin at the eastern glass area, and attempted several northwest returns. The route ended safely at camp but the full party was not kept in direct sight at the beds. Her next priority is to reunite Carlos and Justin beside all four beds and complete the five-person dawn count.

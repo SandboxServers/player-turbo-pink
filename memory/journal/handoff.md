@@ -1,1 +1,1 @@
-Day 38 camp: -208,63,-159, four beds. Dawn priority: count Justin, T.J., Ashley, Cassie, and Carlos beside the beds. Carlos was east at -187,63,-147; T.J. was going east to meet him.
+Day 40 camp hold: still night. Cassie is at -208,63,-159 by the four beds with one nearby friend. Carlos and Justin were reached east but were not retained beside the beds; T.J. was 14 blocks eastward. Next: keep Carlos and Justin in sight and complete the northwest return, then count all five.
