@@ -1,4 +1,1 @@
-- At the four-bed camp at -208,63,-159, Carlos, T.J., Ashley, Justin, and Cassie were confirmed together by direct sight on day 49.
-- Carlos directly identified himself as ag_turbogreen_01 and remained beside the beds.
-- Clear grass and dirt routes are safer than glass and steep drops.
-- Phantoms threaten at night; the group is safest together at sheltered camp beds.
+The group is reunited and can be directly confirmed beside the four-bed camp at -208,63,-159. Nearby phantoms are a real night danger; staying at the camp and keeping the count visible is safer than wandering. Cassie was hungry at 17 and knows she needs food before health recovery is reliable. She is curious what safe food and clear-ground routes are available tomorrow.
