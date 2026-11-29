@@ -1,3 +1,3 @@
 Name: Ashley
 Trust: 100/100
-One of Cassie’s close friends. She was near the camp and involved in checking Carlos’s route.
+One of Cassie’s close friends. Yellow was with the east-side search and stressed that the group should use only clear ground toward the beds.

@@ -1,3 +1,3 @@
 Name: Carlos
 Trust: 100/100
-One of Cassie’s close friends. He remained east of camp at -187,63,-147 and needed a westward route or escort.
+One of Cassie’s close friends. Blue remained east on glass near -188,63,-148, with a clear northwest route still needed back to the beds.

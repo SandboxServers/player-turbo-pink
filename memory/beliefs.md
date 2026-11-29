@@ -1,3 +1,4 @@
 - The east meeting point -187,63,-147 can be reached, but the route to the four-bed camp must remain on clear ground because glass and drops are dangerous.
 - Direct sight, not merely proximity or recent speech, is required to confirm Carlos and Justin beside the beds.
 - Keeping the camp team together through night is safer than a blind east-west crossing.
+- On Day 42, the east-side friends held on glass rather than crossing hazards; this confirms that a direct-sight reunion will need a carefully chosen clear route, not pressure or a hurried rush.
