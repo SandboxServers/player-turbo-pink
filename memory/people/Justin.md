@@ -1,1 +1,1 @@
-Trust: 95/100. Justin remained with the camp group on clear ground and was directly visible beside T.J., Ashley, and Cassie.
+Trust: 100. Held with the camp group on clear ground beside T.J.; a reliable teammate.

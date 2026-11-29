@@ -1,1 +1,1 @@
-Holding plan: at dawn, confirm T.J., Justin, Ashley, and Cassie in direct sight at -208,63,-159; guide Carlos there only on clear ground, and count five only if everyone is visible together.
+Holding at -208,63,-159 with T.J. and Justin and in direct sight; Ashley remains at -198,63,-155. Carlos unconfirmed. Resume at dawn on clear ground, count five only if all visible together.

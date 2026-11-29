@@ -1,1 +1,1 @@
-Trust: 90/100. Ashley tried to guide Carlos northwest on clear ground, returned after he did not reach the waypoint, and helped hold the four-person camp.
+Trust: 100. Rejoined Cassie at the northwest waypoint, but remained there rather than following to camp. She communicated clearly and stayed off the dangerous route.

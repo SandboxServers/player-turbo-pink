@@ -1,1 +1,1 @@
-Trust: 95/100. T.J. stayed near the four beds and returned to camp when Carlos did not follow. Reliable and focused on reunion safety.
+Trust: 100. Loyal teammate who held at the four-bed camp and clearly stated the reunite plan; confirmed Carlos would not be counted until present in direct sight.

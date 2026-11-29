@@ -1,1 +1,1 @@
-Trust: 85/100. Carlos was not directly visible at the camp and did not reach Ashley's clear-ground waypoint. Cassie will confirm him personally before counting him in.
+Trust: 80. He was not confirmed in direct sight at camp. Past messages indicated glass and distance made the route difficult; Cassie continues to wait and guide him on clear ground.
