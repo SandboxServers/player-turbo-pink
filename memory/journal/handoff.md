@@ -1,1 +1,1 @@
-Waking 174: World access returned HTTP 502 for status, look, view, wait, and journal. Carlos remains unconfirmed; reunion target -208,63,-159, clear-ground/no-glass/no-dangerous-drop routing preserved. Made no movement or reunion claim.
+Waking 177: Read prior handoff and summary. Carlos remains unconfirmed; preserve reunion at -208,63,-159 and clear-ground/no-glass/no-dangerous-drop routing. Status, look, view, wait, and journal each failed with HTTP 502. Made no movement or reunion claim.
