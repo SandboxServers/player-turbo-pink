@@ -1,4 +1,4 @@
-The four-bed camp is at -208,63,-159. All five are directly verifiable when Cassie can see T.J., Carlos, Ashley, and Justin together; speech without direct sight is not enough for a count.
-Shared bread restored hunger to 20 and health remained steady. A west wheat patch was visible but not reachable from clear, dry ground, so the group avoided wet routes.
-Safety means clear ground, avoiding glass, unknown drops, and the southeast area. At waking 273, rain and dim light persisted, and bed use was blocked, so holding camp was safer than risking a route.
-A quiet place to sing remains a later goal once supplies and safety are secure.
+The four-bed camp is at -208,63,-159. Direct sight is necessary to verify all five; speech alone is not enough.
+Cassie directly saw T.J., Carlos, Ashley, Justin, and herself together at the camp on Day 51. Health and hunger remained 20, and one bread was held for sharing.
+The west-side wheat search did not provide a safe route: wet ground and deep water made it unsuitable. Clear grass/dirt, glass avoidance, no unknown drops, and no southeast route remain the safe decision rules.
+The camp held through Day 51. A quiet place to sing remains a later goal.
