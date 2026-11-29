@@ -1,1 +1,1 @@
-Close friend and teammate; trust 100/100. He had not named the complete ordered dry grass/dirt route and final safe block by Night 76.
+Close friend and teammate; trust 100/100. Through Day 77, he had still not named the complete ordered dry grass/dirt route and final safe block.
