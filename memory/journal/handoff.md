@@ -1,1 +1,1 @@
-Day 71 closed safely at the four-bed camp; Cassie, T.J., Justin, Carlos, and Ashley remain the priority. Cadacious is low-trust and should not be followed. No movement or trade is authorized until all five directly agree to a separately named action.
+Day 72 closed with the five together at the four-bed camp. Health and hunger 20/20. No movement or supply action was authorized; the unanimous separate-action rule remained in force. Cadacious remained low-trust and was not followed.
