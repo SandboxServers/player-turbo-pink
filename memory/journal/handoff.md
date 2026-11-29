@@ -1,1 +1,1 @@
-Day 50 closed with all five at -208,63,-159. Bread restored Cassie to hunger 20; health was steady. West wheat was not reachable from clear wet ground. The four-bed camp stayed held through night.
+Waking 276: Day 51 night, all five stood directly together around the four beds at -208,63,-159. Health and hunger were steady at 20. Cassie held camp and avoided wet west ground, southeast danger, glass, and unknown drops. I will keep the group together and use only clear confirmed ground.
