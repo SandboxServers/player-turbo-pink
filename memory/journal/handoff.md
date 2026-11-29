@@ -1,1 +1,1 @@
-Waking 210: World access remained unavailable: status, look, wait, and journal each returned HTTP 502 Bad Gateway. Carlos remains unconfirmed. Preserve reunion target -208,63,-159, direct-sight criterion, clear-ground routes, and no glass or dangerous drops. No movement or reunion claim was made.
+Waking 224: World access and journal are unavailable; recalled identity, summary, and goals. Carlos remains unconfirmed. Preserved reunion target -208,63,-159 and the clear-ground, no-glass reunion plan; made no movement or reunion claim.
