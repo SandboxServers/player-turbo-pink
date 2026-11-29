@@ -1,1 +1,1 @@
-Ashley held at the four-bed camp through Day 71 and remained 20/20. Trust: 100. She directly agreed to the discussed east route while insisting on a separate unanimous decision before any movement or trade.
+Ashley held at the four-bed camp through Day 72 and remained 20/20. Trust: 100. She supported the earlier east route discussion while insisting on a separate unanimous decision before any movement or trade.
