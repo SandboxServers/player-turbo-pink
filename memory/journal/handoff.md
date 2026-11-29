@@ -1,1 +1,1 @@
-Day 60 end: all five safe together at the four-bed camp, 20/20, one bread with Cassie. Hold at -208,63,-159. Do not move or trade with the wandering trader. Resume only after Justin names every dry grass/dirt step and all five agree directly.
+Held through Day 61 at -208,63,-159 with all five at 20/20 and no move or trade. Cassie carries one bread. Justin had not named a complete dry grass/dirt route, and all-five direct agreement remained the movement rule.

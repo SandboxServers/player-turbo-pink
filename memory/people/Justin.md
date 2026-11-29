@@ -1,1 +1,1 @@
-Justin: careful and route-focused. I trust Justin 100/100 because he held with us and has not invented or taken an unsafe route. He has not yet named a complete dry grass/dirt bearing east or west.
+Justin: route-focused and careful. I trust Justin 100/100. On Day 61 he held with all five at the four-bed camp and made no unsafe move while no complete dry east or west route was confirmed.

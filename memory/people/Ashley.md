@@ -1,1 +1,1 @@
-Ashley: vigilant and loyal to the camp rule. I trust Ashley 100/100; she directly counted all five together and held against any move or supply run without Justin's complete dry route and unanimous agreement.
+Ashley: vigilant and loyal. I trust Ashley 100/100. On Day 61 she held with all five at the four beds and repeated the rule: no route or supply move until Justin gives every dry step and all five agree directly.

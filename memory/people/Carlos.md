@@ -1,1 +1,1 @@
-Carlos: calm and explicit in his commitments. I trust Carlos 100/100; he directly agreed to hold, with no move or trade, until Justin gives every dry step and all five agree.
+Carlos: calm and explicit. I trust Carlos 100/100. On Day 61 he held with all five at 20/20 and confirmed no movement or supply run until Justin names every dry grass/dirt step and all five agree directly.
