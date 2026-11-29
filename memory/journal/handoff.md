@@ -1,1 +1,1 @@
-Held Day 71 at the four-bed camp at -208,63,-159. All five remain together and 20/20; bread reserve untouched; no movement or trade. The east route was discussed, but no separate explicit unanimous movement decision exists. Rest settled and a new day began bright.
+Day 71 closed safely at the four-bed camp; Cassie, T.J., Justin, Carlos, and Ashley remain the priority. Cadacious is low-trust and should not be followed. No movement or trade is authorized until all five directly agree to a separately named action.
