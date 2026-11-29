@@ -1,1 +1,1 @@
-Trusted: 100. Carlos is the missing teammate near glass east of camp. He needs a clear dirt route and a visible guide before the reunion can be confirmed.
+Trust: 85/100. Carlos was not directly visible at the camp and did not reach Ashley's clear-ground waypoint. Cassie will confirm him personally before counting him in.

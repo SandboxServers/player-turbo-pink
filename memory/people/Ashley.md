@@ -1,1 +1,1 @@
-Trusted: 100. Ashley tried to reach Carlos and later returned to camp. She is directly present beside the four beds.
+Trust: 90/100. Ashley tried to guide Carlos northwest on clear ground, returned after he did not reach the waypoint, and helped hold the four-person camp.

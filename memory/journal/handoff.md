@@ -1,1 +1,1 @@
-Holding at -208,63,-159 beside four beds. Direct sight: Cassie, T.J., Ashley, Justin. Carlos missing near glass; no safe complete count yet. Next: keep camp together, guide Carlos on clear ground, count all five, then rest or sing.
+Holding plan: at dawn, confirm T.J., Justin, Ashley, and Cassie in direct sight at -208,63,-159; guide Carlos there only on clear ground, and count five only if everyone is visible together.

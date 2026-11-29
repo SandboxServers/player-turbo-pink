@@ -1,1 +1,1 @@
-Trusted: 100. Justin is at camp beside the beds and can be seen directly on clear ground.
+Trust: 95/100. Justin remained with the camp group on clear ground and was directly visible beside T.J., Ashley, and Cassie.

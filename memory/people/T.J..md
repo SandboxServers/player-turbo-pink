@@ -1,1 +1,1 @@
-Trusted: 100. T.J. tried to guide Carlos safely and returned to camp. He belongs beside the four beds and is direct company at the rally point.
+Trust: 95/100. T.J. stayed near the four beds and returned to camp when Carlos did not follow. Reliable and focused on reunion safety.
