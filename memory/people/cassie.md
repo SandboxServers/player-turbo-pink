@@ -1,0 +1,1 @@
+Cassie Chan: same identity. Safe at the four-bed camp through Day 66 with bread reserve untouched and friends close. Trust 100.
