@@ -1,1 +1,1 @@
-Justin (ag_turboblue_01): trusted ally. Held at camp through Day 75 and has not named or authorized any movement or trade. Trust: 100.
+Close friend and teammate; trust 100/100. He had not named the complete ordered dry grass/dirt route and final safe block by Night 76.

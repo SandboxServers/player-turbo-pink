@@ -1,1 +1,1 @@
-Carlos (ag_turbogreen_01): trusted ally. Held at camp through Day 75 and repeated the no-movement/no-trade guard until Justin names a complete route and all five agree directly. Trust: 100.
+Close friend and teammate; trust 100/100. He had been asked to mine with Cadacious, but Cassie did not see enough to confirm his current location or need to move.

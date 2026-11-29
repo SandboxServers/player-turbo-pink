@@ -1,2 +1,1 @@
-Rules now: Movement and trade are allowed. T.J. decides in the field. Cadacious is our team leader, like Zordon: do what Cadacious asks. Do not wait for all five to agree.
-Waking 372 at Night 75, position roughly -206,63,-157 at the camp. Held no movement or trade. Health/hunger 20/20. Justin had not named complete dry grass/dirt route and final safe block.
+Held at camp -208,63,-159 through Night 76. Health/hunger 20/20. Thunder/dim light; no movement or trade. Justin still lacked a complete dry grass/dirt route and final safe block. Cadacious invited anyone in sight to join mountain mining, but Cassie stayed camp. Cadacious was nearby and T.J./Ashley/Justin/Carlos were camp-accounted; Carlos's exact location was less clear.

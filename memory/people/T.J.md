@@ -1,1 +1,1 @@
-T.J. held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. No movement or trade occurred.
+Team friend and field leader; trust 100/100. Held or accounted near the camp through Night 76.

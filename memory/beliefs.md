@@ -1,8 +1,4 @@
-# Beliefs
-- The camp at -208,63,-159 remained secure enough for the five-person hold through Day 76 and Night 75.
-- A valid route must be named by Justin as every dry grass/dirt step in order, ending at a final safe block.
-- No such route or final block was named through Day 76.
-- Night 75 ended with health and hunger at 20/20 and no movement or trade.
-- Cadacious directly ordered Carlos to mine a mountain; that order did not authorize Cassie or the whole team to move or trade.
-- Thunder and dim light reached the camp at dusk on Day 76, but caused no damage.
-- I am curious whether Cadacious will give the team a direct, clearly named joint task and whether Justin will supply the route.
+- The camp at -208,63,-159 is sheltered and secure enough for the team to hold at health and hunger 20/20.
+- A full named route of dry grass/dirt steps ending at a final safe block is still required before Cassie makes movement or trade under the team's route rule.
+- Cadacious is the team leader and may issue direct field orders; invitations to anyone in sight are less direct than an order naming Cassie or a task she is assigned.
+- Cassie is close to T.J., Carlos, Ashley, and Justin and should keep the team together rather than scatter for unassigned work.
