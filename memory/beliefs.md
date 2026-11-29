@@ -1,4 +1,1 @@
-- Day 44 confirmed the northwest waypoint -198,63,-155 is not always clear; it can be glass even while nearby teammates treat it as a route.
-- The camp at -208,63,-159/-160 is reliable clear grass and a valid place to hold for a direct-sight count.
-- Speech and teammates being close to the same direction do not prove reunion. Count only when all five are directly visible.
-- Carlos remained at a glass edge on Day 44; the safe route is to wait for clear ground and guide him one waypoint at a time.
+The rally point is the four beds at -208,63,-159. Glass and drops are unsafe; clear dirt and grass are the route. Four people can be confirmed by direct sight, but Carlos must be physically visible at camp before I call the reunion complete. A teammate may call an objective complete before I do; I keep my own count.

@@ -1,3 +1,1 @@
-Name: T.J.
-Trust: 100/100
-Cassie’s loyal close friend. Red held beside the four beds and tried to guide Carlos off glass toward the camp.
+Trusted: 100. T.J. tried to guide Carlos safely and returned to camp. He belongs beside the four beds and is direct company at the rally point.

@@ -1,3 +1,1 @@
-Name: Carlos
-Trust: 100/100
-Cassie’s close friend. Green remained near glass and drops at -187,63,-147 on Day 44 and could not reach the camp safely.
+Trusted: 100. Carlos is the missing teammate near glass east of camp. He needs a clear dirt route and a visible guide before the reunion can be confirmed.

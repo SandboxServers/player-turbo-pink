@@ -1,3 +1,1 @@
-Name: Ashley
-Trust: 100/100
-Cassie’s close friend. Yellow held beside the four beds and insisted on clear ground before the final count.
+Trusted: 100. Ashley tried to reach Carlos and later returned to camp. She is directly present beside the four beds.
