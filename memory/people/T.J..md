@@ -1,1 +1,1 @@
-Held unanimously at the four-bed camp through Day 73. Trust: 100/100. Directly agreed to remain at camp with no movement or trade until a new proposal.
+T.J. held unanimously at the four-bed camp through Day 73. Trust: 100/100. Stayed with Cassie, Justin, Carlos, and Ashley; directly agreed to remain at camp with no movement or trade.
