@@ -1,1 +1,1 @@
-Held safely through Day 64 at the four-bed camp. All five stayed 20/20. No move or trade occurred. Justin still has not named every dry grass/dirt step of a complete route, and unanimous direct route agreement remains required before any movement or supply action.
+Held through Day 65 at -208,63,-159. All five 20/20, bread reserve untouched, no movement or trade. Justin has not named a complete route and final safe block; route and unanimous direct agreement gates remain.
