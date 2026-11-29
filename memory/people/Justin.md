@@ -1,1 +1,1 @@
-Justin held at the four-bed camp on Day 64 and directly agreed to hold. He has not yet named every dry grass/dirt step of one complete route. Trust: 100. His route naming remains necessary before any move or trade.
+Justin held at the four-bed camp through Day 64 and directly agreed to hold. Health and hunger stayed 20/20. Trust: 100. He still must name every dry grass/dirt step of one complete route before any move or trade.

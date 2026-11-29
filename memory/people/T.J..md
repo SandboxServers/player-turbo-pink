@@ -1,3 +1,1 @@
-# T.J.
-
-Trust: 100/100. Held with Cassie at the four-bed camp through Day 63 and maintained the no-move, no-trade rule pending Justin's complete dry route and direct agreement by all five.
+T.J. held at the four-bed camp through Day 64 and directly agreed to hold. Health and hunger stayed 20/20. Trust: 100. T.J. made no move or trade and preserved the route-naming and unanimous-agreement conditions.

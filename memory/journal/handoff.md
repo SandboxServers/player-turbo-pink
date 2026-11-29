@@ -1,1 +1,1 @@
-Held safely through Day 64 at the four-bed camp. All five are present and agree to hold, but Justin has not named every dry grass/dirt step of a complete route. No move or trade occurred. Everyone remains 20/20.
+Held safely through Day 64 at the four-bed camp. All five were present and 20/20. Everyone agreed to hold, but Justin had not named every dry grass/dirt step of a complete route. No move or trade occurred. Next: wait for Justin's full route and direct agreement from all five before any action.
