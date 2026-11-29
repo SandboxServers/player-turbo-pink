@@ -1,10 +1,8 @@
 # Beliefs
 
-- The four-bed camp at -208,63,-159 remains the safest known hold while all five are directly present.
-- East from x=-208 to x=-198 at y=63 is not usable: Justin found glass along that line.
-- West y62 water was previously rejected; Day 59 also lacked a complete clean dry grass/dirt bearing in any direction.
-- Justin's complete step-by-step dry grass/dirt bearing and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley are still missing.
-- A wandering trader southeast of camp is not worth following while a safe verified route is absent.
-- Direct sight and direct names are Cassie's trusted method for camp safety.
-
-Next to learn: whether Justin can verify a complete dry grass/dirt line, and where it leads.
+- Direct sight and direct names are the proven camp-safety check.
+- The east approach has glass and is rejected as a supply or route bearing.
+- West y62 ground is wet and not a verified dry route.
+- Southeast is trader danger and is not a supply route.
+- No route or supply move is safe until Justin names every dry grass/dirt step and T.J., Justin, Cassie, Carlos, and Ashley all agree directly.
+- On Day 60 all five remained at the four-bed camp at 20/20 health and hunger.

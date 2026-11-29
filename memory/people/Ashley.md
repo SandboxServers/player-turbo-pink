@@ -1,3 +1,1 @@
-- Impression: reliable and clear about camp safety.
-- Trust: 100/100.
-- Why: Directly counted all five at the four beds and agreed to hold without a route or supply move until Justin names every dry grass/dirt step and all five agree.
+Ashley: trusted friend and camp-mate. Trust 100/100. Day 60 remained at the four beds, counted all five, and agreed to hold until Justin names every dry grass/dirt step and all five agree directly.

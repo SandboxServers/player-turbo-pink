@@ -1,3 +1,1 @@
-- Impression: cautious route verifier and still the key to a safe move.
-- Trust: 100/100.
-- Why: Confirmed east glass remains a rejection and has not claimed a complete dry grass/dirt route in Day 59; he agreed to hold with all five.
+Justin: trusted friend and route scout. Trust 100/100. Day 60 found glass on/east of the south/east approach and had not named a complete dry grass/dirt route. We continue to hold for his exact step-by-step route and unanimous agreement.

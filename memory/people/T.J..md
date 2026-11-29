@@ -1,2 +1,1 @@
-Trust: 95/100
-T.J. remained directly present with Cassie, Justin, Carlos, and Ashley at the four-bed camp through Days 52–56. He repeatedly supported the hold and refused east, west, southeast, and supply moves until Justin verified a complete dry grass/dirt bearing and all five agreed directly.
+T.J.: trusted friend and camp-mate. Trust 100/100. Day 60 held with Cassie and the group and publicly affirmed no unsafe route or supply move until Justin names a complete dry grass/dirt route and all five agree.

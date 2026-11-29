@@ -1,3 +1,1 @@
-- Impression: loyal, direct, and cautious.
-- Trust: 100/100.
-- Why: Directly agreed to hold with all five and to require Justin's complete dry route plus all-five agreement before any move or supply run.
+Carlos: trusted friend and camp-mate. Trust 100/100. Day 60 held beside all five and agreed to no move or supply run until Justin names a complete dry route and everyone agrees directly.
