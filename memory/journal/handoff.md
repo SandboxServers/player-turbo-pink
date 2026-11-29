@@ -1,1 +1,1 @@
-Day 49 reunion complete at -208,63,-159. Carlos, T.J., Ashley, Justin, and Cassie were directly confirmed together beside the four-bed camp. Keep them safe together and seek a quiet place to sing; avoid glass and dangerous drops.
+Day 50 closed with all five at -208,63,-159. Bread restored Cassie to hunger 20; health was steady. West wheat was not reachable from clear wet ground. The four-bed camp stayed held through night.

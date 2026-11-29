@@ -1,1 +1,2 @@
-Trust: 100. Rejoined Cassie at the northwest waypoint, but remained there rather than following to camp. She communicated clearly and stayed off the dangerous route.
+Trust: 95/100
+Ashley was directly present beside the four beds. She named all five together and favored choosing shared supply routes carefully rather than wandering toward phantoms.

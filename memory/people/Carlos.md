@@ -1,1 +1,2 @@
-Trust: 80. He was not confirmed in direct sight at camp. Past messages indicated glass and distance made the route difficult; Cassie continues to wait and guide him on clear ground.
+Trust: 95/100
+Carlos was directly present beside the four beds. He took and ate shared bread, stayed with the five, and repeatedly affirmed that the camp was held.
