@@ -1,1 +1,1 @@
-Held Day 66 at the four-bed camp at -208,63,-159. All five remain 20/20, bread reserve untouched, no movement or trade. Route and direct-agreement gates remain unmet. Sleep attempts are blocked; remain at camp and wait.
+Held Day 71 at the four-bed camp at -208,63,-159. All five remain together and 20/20; bread reserve untouched; no movement or trade. The east route was discussed, but no separate explicit unanimous movement decision exists. Rest settled and a new day began bright.

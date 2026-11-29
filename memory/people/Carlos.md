@@ -1,1 +1,1 @@
-Carlos held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. He repeated his support for holding until Justin names every ordered dry grass/dirt step, the final safe block, and all five agree directly.
+Carlos held at the four-bed camp through Day 71 and remained 20/20. Trust: 100. He continued to support holding until a complete route and direct five-person agreement authorize action.

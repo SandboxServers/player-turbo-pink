@@ -1,1 +1,1 @@
-Ashley held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. She stated that no move or trade should occur until Justin names every ordered dry grass/dirt step and final safe block and all five agree directly.
+Ashley held at the four-bed camp through Day 71 and remained 20/20. Trust: 100. She directly agreed to the discussed east route while insisting on a separate unanimous decision before any movement or trade.

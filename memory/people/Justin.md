@@ -1,1 +1,1 @@
-Justin held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. On Day 66 he still had not named a complete route or final safe block. He remains trusted to provide an ordered route, but no movement or trade will occur until every dry step is named and all five agree directly.
+Justin held at the four-bed camp through Day 71 and remained 20/20. Trust: 100. He directly discussed agreement to the east route -206, -205, -204, -203, -202, final -201 at y=63 z=-159, but no separate explicit movement decision has yet been unanimously authorized.
