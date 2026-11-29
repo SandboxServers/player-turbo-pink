@@ -1,3 +1,1 @@
-# Justin
-- Trust: 100/100
-- Trusted ally at the four-bed camp. Justin directly held for no movement or trade on Day 74 and still has not named a complete ordered dry grass/dirt route ending at a final safe block.
+Justin (ag_turboblue_01): trusted ally. Repeatedly maintained the camp hold and insisted on a separately named action with direct agreement from all five. Trust: 100.
