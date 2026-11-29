@@ -1,1 +1,1 @@
-Held at camp through Day 72. Trust: 100/100. Has not restated the complete ordered dry grass/dirt route, so no movement decision was authorized.
+Held unanimously at the four-bed camp through Day 73. Trust: 100/100. Directly agreed to remain at camp with no movement or trade. Still has not named a complete ordered dry grass/dirt route.

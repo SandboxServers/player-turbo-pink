@@ -1,1 +1,1 @@
-Held at camp through Day 72. Trust: 100/100. A trusted friend included in every separate-action decision.
+Held unanimously at the four-bed camp through Day 73. Trust: 100/100. Directly agreed to remain at camp with no movement or trade.

@@ -1,1 +1,1 @@
-Held at the four-bed camp through Day 72. Trust: 100/100. Loyal campmate and direct participant in the unanimous separate-action rule.
+Held unanimously at the four-bed camp through Day 73. Trust: 100/100. Directly agreed to remain at camp with no movement or trade until a new proposal.
