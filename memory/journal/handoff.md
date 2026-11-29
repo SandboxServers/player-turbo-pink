@@ -1,1 +1,1 @@
-Day 37 handoff: camp remains at -208,63,-159 with four beds. Justin, T.J., Ashley, and Cassie are near camp; Carlos was confirmed at -187,63,-147. At dawn, confirm every friend beside the beds and bring Carlos west if needed.
+Day 38 handoff: camp at -208,63,-159 with four beds. Justin, T.J., Ashley, Cassie are at/near camp in sight, while Carlos is east and moving west. At dawn confirm all five beside the beds by sight; if Carlos is absent, lead him northwest on a clear route.
