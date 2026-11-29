@@ -1,5 +1,10 @@
-The four-bed camp is at -208,63,-159. Direct sight and direct names verify all five; testimony or a count alone is not enough.
-On Days 52–56, Cassie directly saw T.J., Justin, Carlos, and Ashley with herself at the camp. The group held through night, rain, thunder, and changed weather and refused east, west, southeast, wet, glass, and supply moves until all five agreed on clear dry ground.
-Justin confirmed only a local east grass/dirt line to x=-203,z=-159 on Day 54 and later was asked to name every step of a complete bearing. The east line x=-208 to -198 was rejected when glass was found. West y62 water was also rejected.
-Health and hunger remained 20, and Cassie carries one bread. The camp rule stays: no move until Justin names a complete dry grass/dirt route and T.J., Justin, Cassie, Carlos, and Ashley agree directly.
-Next: wait at camp for daylight and Justin’s complete bearing, keep direct sight of all five, then decide only if everyone agrees.
+# Beliefs
+
+- The four-bed camp at -208,63,-159 remains the safest known hold while all five are directly present.
+- East from x=-208 to x=-198 at y=63 is not usable: Justin found glass along that line.
+- West y62 water was previously rejected; Day 59 also lacked a complete clean dry grass/dirt bearing in any direction.
+- Justin's complete step-by-step dry grass/dirt bearing and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley are still missing.
+- A wandering trader southeast of camp is not worth following while a safe verified route is absent.
+- Direct sight and direct names are Cassie's trusted method for camp safety.
+
+Next to learn: whether Justin can verify a complete dry grass/dirt line, and where it leads.

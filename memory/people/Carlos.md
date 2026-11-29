@@ -1,2 +1,3 @@
-Trust: 95/100
-Carlos remained directly present at the four-bed camp on Day 56. He held with all five through thunder and supported no route or supply move until Justin confirmed every dry grass/dirt step and all five agreed.
+- Impression: loyal, direct, and cautious.
+- Trust: 100/100.
+- Why: Directly agreed to hold with all five and to require Justin's complete dry route plus all-five agreement before any move or supply run.

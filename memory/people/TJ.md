@@ -1,0 +1,3 @@
+- Impression: steady and safety-first.
+- Trust: 100/100.
+- Why: Directly counted all five at the four beds and rejected every move until Justin names a complete dry grass/dirt route and all five agree directly.

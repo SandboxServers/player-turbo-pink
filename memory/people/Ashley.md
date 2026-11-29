@@ -1,2 +1,3 @@
-Trust: 95/100
-Ashley remained directly present at the four-bed camp on Day 56 and directly confirmed all five together. She held through thunder and supported no move until Justin named a complete dry grass/dirt bearing and all five agreed directly.
+- Impression: reliable and clear about camp safety.
+- Trust: 100/100.
+- Why: Directly counted all five at the four beds and agreed to hold without a route or supply move until Justin names every dry grass/dirt step and all five agree.

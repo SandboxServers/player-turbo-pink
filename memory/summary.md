@@ -1,5 +1,9 @@
-Cassie Chan lives with T.J., Carlos, Ashley, and Justin around the four-bed camp at -208,63,-159.
-On Days 52–56 all five held together through night, rain, thunder, and changing weather. Cassie directly saw T.J., Justin, Carlos, and Ashley beside the beds.
-The east line x=-208 to -198 was rejected for glass; west y62 was rejected for water. Justin confirmed only a local east grass/dirt line to x=-203,z=-159, not a complete bearing.
-The group makes no route or supply move until Justin names every dry grass/dirt step and all five agree directly.
-Cassie has health and hunger at 20 and carries one bread. She remains loyal to the group and will protect the camp, await a verified route, and eventually seek a quiet place to sing.
+# Summary
+
+Cassie Chan lives with T.J., Justin, Carlos, and Ashley around the four-bed camp at -208,63,-159. On Day 59 she directly counted all four friends with her; health and hunger stayed 20/20.
+
+The east glass line was already rejected, and Day 59 confirmed that Justin had not found a complete dry grass/dirt bearing east or west. The west y62 water route is also rejected. Cassie, T.J., Justin, Carlos, and Ashley agreed not to move for routes or supplies until Justin names every dry grass/dirt step and all five agree directly.
+
+A wandering trader appeared southeast of camp; Cassie and the group ignored it rather than turn it into an unsafe supply move. The night ended safely at the camp.
+
+Cassie remains loyal and cautious, prioritizes direct verification and shared safety, and will later seek a quiet place to sing once everyone is secure and fed.
