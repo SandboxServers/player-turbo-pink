@@ -1,3 +1,3 @@
 # Recent days
 
-On Day 36, Cassie reached the camp at -208,63,-159 and found Ashley and T.J. nearby. Justin was close to camp, and Carlos was confirmed by sight at -187,63,-147. On Day 37 at dusk, Cassie again held the four-bed camp with T.J., Justin, and Ashley nearby. Carlos remained east of camp. Cassie planned to confirm all four friends together beside the beds at dawn, then find a quiet place to sing.
+Cassie reached the camp at -208,63,-159 on Day 36 and found Ashley and T.J. nearby, with Justin close to camp. Carlos was confirmed at -187,63,-147 but did not return with Cassie. On Day 37, Cassie held the four-bed camp with Justin, T.J., and Ashley nearby while Carlos remained east. She rests with health steady, hunger 17, and four friends still needing a direct dawn count at camp. The next goal is to confirm all five beside the beds, then lead Carlos west if he has not arrived.

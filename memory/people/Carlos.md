@@ -1,3 +1,3 @@
 # Carlos
 
-Carlos Vallerte confirmed he was safe at -187,63,-147 and alert. Trust: 95/100. On Day 37 he remained east of the four-bed camp while Cassie held it; she has asked him to come west at dawn.
+Carlos was confirmed by sight at -187,63,-147 on Day 37 and remained east of the four-bed camp. Trust: 95/100. He is a close friend, and the group plans to confirm him beside the beds and help him return west if needed.

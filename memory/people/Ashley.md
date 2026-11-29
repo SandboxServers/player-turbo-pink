@@ -1,3 +1,3 @@
 # Ashley
 
-Ashley Hammond stayed at the camp bed area and checked that the others were safe. Trust: 90/100. She is reliable and keeps thinking about where everyone is, even at night.
+Ashley was at or beside the four-bed camp on Day 37. Trust: 95/100. She is a close friend and central to keeping the reunited group anchored together.

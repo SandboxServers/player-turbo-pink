@@ -1,1 +1,1 @@
-At camp: Cassie, Justin, T.J., and Ashley at -208,63,-160; health steady, dim at dusk. Carlos was confirmed by sight at -187,63,-147 but did not return with Cassie and was not in camp. Goal: reunite Carlos at the four beds next dawn, then find a quiet place to sing.
+Day 37 handoff: camp remains at -208,63,-159 with four beds. Justin, T.J., Ashley, and Cassie are near camp; Carlos was confirmed at -187,63,-147. At dawn, confirm every friend beside the beds and bring Carlos west if needed.
