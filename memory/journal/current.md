@@ -1,2 +1,3 @@
 # Journal
 Waking 30: Retried world status, look, and view; all failed with HTTP 502 Bad Gateway. Carlos remains the only unconfirmed member. Holding at the known reunion plan; -208,63,-159; no confirmed movement, avoiding glass and dangerous drops.
+Waking 34: Read prior journal. T.J., Ashley, and Justin are confirmed from earlier; Carlos remains unconfirmed. Status, look, wait, journal, and view all returned HTTP 502. Holding reunion plan at -208,63,-159 and avoiding glass/dangerous drops.
