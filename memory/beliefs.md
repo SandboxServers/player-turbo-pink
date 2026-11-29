@@ -4,8 +4,8 @@
 - Cassie carries one bread and no special equipment is in her hands.
 - Rain cleared during Day 62 and nightfall followed; the hold remained safe.
 - The south and southeast approaches include glass and remain unsuitable or unverified.
-- East and west dry grass/dirt bearings remain unconfirmed; Justin has not named every step of a complete route.
-- Direct hold agreement was given or restated by T.J., Justin, Cassie, Carlos, and Ashley: no movement, trade, or supply run until a complete dry route and unanimous direct agreement are present.
+- East and west dry grass/dirt bearings remain unconfirmed; Justin had not named every step of a complete route through Day 62.
+- Direct hold agreement was restated by T.J., Justin, Cassie, Carlos, and Ashley: no movement, trade, or supply run until a complete dry route and unanimous direct agreement are present.
 - The wandering trader was not approached or traded with.
 - Cassie learned that the hold rule survived weather and nightfall without loss of health or hunger.
 - Cassie is curious whether Justin will give a complete, step-by-step route and whether all five will directly agree before acting.
