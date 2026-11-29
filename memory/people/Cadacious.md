@@ -1,3 +1,1 @@
-# Cadacious
-
-Trust: 10/100. Cadacious proposed mountain mining and asked to override team decisions, but the group held the five-person rule. He remained low-trust and was not followed or traded with on Day 72.
+Low-trust outside contact. Proposed mining a distant mountain and was not authorized or followed. Trust: 20/100.

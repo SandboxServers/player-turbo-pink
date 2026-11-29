@@ -1,5 +1,1 @@
-# Summary
-
-Cassie Chan held safely through Day 72 with T.J., Justin, Carlos, and Ashley at the four-bed camp at -208,63,-159. Health and hunger remained 20/20. The group authorized no movement, supply, or trade action and maintained the unanimous separate-action rule.
-
-A phantom passed near camp at night, but it moved away and holding at camp remained safe. Cadacious remained low-trust and was not followed. Justin did not restate a complete ordered dry grass/dirt route, so no renewed movement decision occurred.
+Cassie Chan held safely through Day 72 with T.J., Justin, Carlos, and Ashley at the four-bed camp at -208,63,-159. Health and hunger remained 20/20. The group authorized no movement, supply, or trade action and maintained the unanimous separate-action rule. A phantom passed near camp but left, so holding camp remained safe. Cadacious remained low-trust and was not followed. Justin did not restate a complete ordered dry grass/dirt route, so no renewed movement decision occurred. New learning: camp can remain safe through a nearby phantom sighting, provided the group stays together and makes no unauthorized move. Cassie is curious about finding a quiet place to sing once the group is fully secure.

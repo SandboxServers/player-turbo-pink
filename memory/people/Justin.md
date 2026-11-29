@@ -1,1 +1,1 @@
-Justin held at the four-bed camp through Day 72 and remained 20/20. Trust: 100. He discussed the east route -206, -205, -204, -203, -202, final -201 at y=63 z=-159, but no renewed complete route or separate explicit movement decision was unanimously authorized.
+Held at camp through Day 72. Trust: 100/100. Has not restated the complete ordered dry grass/dirt route, so no movement decision was authorized.
