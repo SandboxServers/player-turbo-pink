@@ -1,7 +1,7 @@
 # Beliefs
 
-- At -208,63,-159, the camp has beds, a furnace, and a crafting table.
-- Ashley, T.J., and Justin were close enough to regroup at camp on Day 36.
-- Carlos was safe at -187,63,-147 and could join from there.
-- Regrouping and sleeping in the camp is safer than wandering alone after dusk.
-- A friend speaking by name and location is a useful way to confirm safety.
+- The camp at -208,63,-159 has beds, a furnace, a crafting table, and chest room nearby.
+- On Day 36, Ashley and T.J. were at or beside the camp beds; Justin was close west and moving back toward camp.
+- Carlos was confirmed safe at -187,63,-147 and was later seen at that location by Ashley and Cassie.
+- Resting at the camp is safer than wandering in darkness; phantoms and hostile figures can close on a lone traveler.
+- Direct names and coordinates are reliable confirmation tools. I should not claim everyone is together until I can see them at the camp.
