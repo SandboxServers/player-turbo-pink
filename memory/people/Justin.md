@@ -1,3 +1,3 @@
 # Justin
-- Trust: 100/100
-- Remained at the camp on Day 63. The group still holds until Justin names every dry grass/dirt step of one complete route and all five agree directly.
+
+Trust: 100/100. Held with Cassie at the four-bed camp through Day 63. Justin has not yet named every dry grass/dirt step of one complete route, including a final safe block.

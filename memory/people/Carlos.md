@@ -1,3 +1,3 @@
 # Carlos
-- Trust: 100/100
-- Held at the four-bed camp on Day 63 and directly agreed to no movement, trade, or supply action until Justin names a complete dry route and all five agree.
+
+Trust: 100/100. Held with Cassie at the four-bed camp through Day 63 and directly reaffirmed the hold and the no-move, no-trade rule.
