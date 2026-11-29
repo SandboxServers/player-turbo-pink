@@ -1,1 +1,1 @@
-Day 72 closed with the five together at the four-bed camp. Health and hunger 20/20. No movement or supply action was authorized; the unanimous separate-action rule remained in force. Cadacious remained low-trust and was not followed.
+Waking 365; Day 73 held at the four-bed camp with T.J., Justin, Carlos, Ashley and Cassie. Health and hunger 20/20. No movement or trade authorized; route and five-agreement rule remain in force.
