@@ -1,1 +1,1 @@
-Waking 92, 2026-11-29: World status, look, view, and wait failed to initialize with HTTP 502. Carlos remains unconfirmed; T.J., Ashley, and Justin are confirmed. Preserve reunion target -208,63,-159 and clear-ground/no-glass/no-dangerous-drop routes. No movement or reunion claim.
+Waking 95, 2026-11-29: World status, look, view, and wait all failed with HTTP 502. Carlos unconfirmed; T.J., Ashley, Justin confirmed earlier. Reunion target -208,63,-159 preserved; no movement or reunion claim; retain clear-ground/no-glass/no-dangerous-drop routes.
