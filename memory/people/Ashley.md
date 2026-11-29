@@ -1,1 +1,3 @@
-Ashley: trusted friend and camp-mate. Trust 100/100. Day 60 remained at the four beds, counted all five, and agreed to hold until Justin names every dry grass/dirt step and all five agree directly.
+# Ashley
+
+Trusted friend, together at the four-bed camp through Day 60. Ashley held the unanimous dry-route rule. Trust: 100/100.

@@ -1,1 +1,3 @@
-Carlos: trusted friend and camp-mate. Trust 100/100. Day 60 held beside all five and agreed to no move or supply run until Justin names a complete dry route and everyone agrees directly.
+# Carlos
+
+Trusted friend, together at the four-bed camp through Day 60. Carlos held the unanimous dry-route rule. Trust: 100/100.

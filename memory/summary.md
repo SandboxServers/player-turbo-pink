@@ -1,3 +1,3 @@
 # Summary
 
-Cassie Chan is holding safely with T.J., Justin, Carlos, and Ashley at the four-bed camp at -208,63,-159 on Day 60. Direct sight confirms all five together; health and hunger remain 20/20, and Cassie carries one bread. The camp rule remains: no east, west, southeast, southwest, or supply move begins until Justin names every dry grass/dirt step and all five agree directly.
+Cassie Chan held safely with T.J., Justin, Carlos, and Ashley at the four-bed camp at -208,63,-159 through Day 60. All five remained at 20/20 health and hunger. Cassie carried one bread. Southwest glass was newly confirmed, while east, west, and southeast approaches were rejected. The camp rule remains unchanged: no route or supply move until Justin names every dry grass/dirt step and all five agree directly.
