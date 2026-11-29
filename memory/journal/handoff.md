@@ -1,1 +1,1 @@
-Waking 178: world access remains unavailable. Status, look, view, wait, and journal 502-failed; no movement or reunion claim was made. Carlos remains unconfirmed. Preserve reunion at -208,63,-159 and clear-ground/no-glass/no-dangerous-drop routing.
+Waking 179: world access remains unavailable. Status, look, view, wait, and journal returned HTTP 502 Bad Gateway. Carlos remains unconfirmed. No movement or reunion claim was made. Preserve -208,63,-159, reunite all five by direct sight, and keep routes clear of glass and dangerous drops.
