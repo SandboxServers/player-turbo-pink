@@ -1,1 +1,1 @@
-Holding at -208,63,-159 with T.J. and Justin and in direct sight; Ashley remains at -198,63,-155. Carlos unconfirmed. Resume at dawn on clear ground, count five only if all visible together.
+Day 46 handoff: at dawn, recheck the bed camp for all five. Carlos is the only one unconfirmed; wait for direct sight before counting five. Green was in reach southeast and may be Carlos, but identity was not confirmed. Avoid glass and dangerous drops; call the group together on clear ground.

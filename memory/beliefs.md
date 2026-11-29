@@ -1,1 +1,4 @@
-Clear grass or dirt routes avoid the dangerous glass and water corridor. At -198,63,-155 Ashley held at the northwest waypoint; at -208,63,-159 T.J. and Justin held beside the beds. Traveling to a waypoint does not make nearby agents follow automatically, so repeated direct follow still needs to be checked by sight. Carlos remained unconfirmed and was not visible at camp. The next useful step is to confirm all five together before making a five-person claim.
+- At the four-bed camp, T.J., Ashley, Justin, and Cassie are sometimes directly visible together.
+- The green agent was in reach southeast of camp and is likely Carlos, but identity was not confirmed by a direct name introduction.
+- The glass corridor southeast is unsafe. Clear dirt and grass routes are safer.
+- Phantoms attack at night and can make health fall; shelter with the group is the priority.
