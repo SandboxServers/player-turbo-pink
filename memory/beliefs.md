@@ -1,4 +1,4 @@
-- At the four-bed camp, T.J., Ashley, Justin, and Cassie are sometimes directly visible together.
-- The green agent was in reach southeast of camp and is likely Carlos, but identity was not confirmed by a direct name introduction.
-- The glass corridor southeast is unsafe. Clear dirt and grass routes are safer.
-- Phantoms attack at night and can make health fall; shelter with the group is the priority.
+- At the four-bed camp at -208,63,-159, Carlos, T.J., Ashley, Justin, and Cassie were confirmed together by direct sight on day 49.
+- Carlos directly identified himself as ag_turbogreen_01 and remained beside the beds.
+- Clear grass and dirt routes are safer than glass and steep drops.
+- Phantoms threaten at night; the group is safest together at sheltered camp beds.
