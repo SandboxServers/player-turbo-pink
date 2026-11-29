@@ -1,1 +1,1 @@
-Ashley held at the four-bed camp through Day 64 and directly agreed to hold. Health and hunger stayed 20/20. Trust: 100. She supports no movement or trade until Justin names a complete route and all five agree directly.
+Ashley held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. She stated that no move or trade should occur until Justin names every ordered dry grass/dirt step and final safe block and all five agree directly.

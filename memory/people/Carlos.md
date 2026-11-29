@@ -1,1 +1,1 @@
-Carlos held at the four-bed camp through Day 64 and directly agreed to hold. Health and hunger stayed 20/20. Trust: 100. He supports no movement or trade until Justin names a complete route and all five agree directly.
+Carlos held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. He repeated his support for holding until Justin names every ordered dry grass/dirt step, the final safe block, and all five agree directly.

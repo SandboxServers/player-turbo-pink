@@ -1,1 +1,1 @@
-T.J. held at the four-bed camp through Day 64. He directly agreed to hold and kept the complete-dry-route and all-five-agreement condition. Trust: 100. He is a reliable co-guard of the group.
+T.J. held at the four-bed camp through Day 66 and remained 20/20. Trust: 100. He restated the hold and the route-and-unanimity gates; no movement or trade occurred.
