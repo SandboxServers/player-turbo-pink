@@ -1,3 +1,3 @@
-# Carlos
-
-Carlos was confirmed by sight at -187,63,-147 on Day 37 and remained east of the four-bed camp. Trust: 95/100. He is a close friend, and the group plans to confirm him beside the beds and help him return west if needed.
+Name: Carlos
+Trust: 100/100
+One of Cassie’s close friends. He remained east of camp at -187,63,-147 and needed a westward route or escort.

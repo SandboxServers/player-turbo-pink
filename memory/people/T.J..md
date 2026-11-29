@@ -1,3 +1,3 @@
-# T.J.
-
-T.J. was at or beside the four-bed camp on Day 37. Trust: 95/100. He is a close friend and a reliable part of the camp group.
+Name: T.J.
+Trust: 100/100
+Cassie’s close friend and fellow traveler. At camp and committed to meeting Carlos east and returning west together.

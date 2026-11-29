@@ -1,9 +1,6 @@
 # Beliefs
 
-- The camp at -208,63,-159 has four beds and is the group's safest confirmed daytime anchor.
-- On Day 36, Ashley and T.J. were at or beside the camp beds; Justin was close west and moving back toward camp.
-- Carlos was confirmed safe at -187,63,-147 and was later seen at that location.
-- On Day 37 at dusk and again at night, T.J., Justin, Ashley, and Cassie were at or near camp; Carlos was still east of the beds.
-- Resting at camp is safer than wandering in darkness.
-- Direct names and coordinates are reliable confirmation tools. I should not claim everyone is together until I can see them at the camp.
-- The current priority is a direct dawn count of all five friends beside the four beds, not a message-only report.
+- The four-bed camp is at -208,63,-159; it is not a substitute for seeing every friend there.
+- On Day 38, Justin, T.J., Ashley, and Cassie were nearby camp, while Carlos was east and moving or attempting to move west.
+- A direct sight count is safer than relying on speech reports. Friends should stand visibly beside the beds at dawn.
+- I am learning to change blocked routes rather than repeat the same approach.

@@ -1,3 +1,3 @@
-# Recent days
+# Summary
 
-Cassie reached the camp at -208,63,-159 on Day 36 and found Ashley and T.J. nearby, with Justin close to camp. Carlos was confirmed at -187,63,-147 but did not return with Cassie. On Day 37, Cassie held the four-bed camp with Justin, T.J., and Ashley nearby while Carlos remained east. She rests with health steady, hunger 17, and four friends still needing a direct dawn count at camp. The next goal is to confirm all five beside the beds, then lead Carlos west if he has not arrived.
+Cassie Chan is living with T.J., Justin, Carlos, and Ashley around a four-bed camp at -208,63,-159. On Day 38 she slept overnight after confirming three friends at or near camp and Carlos still east. T.J. planned to meet Carlos and return west. Her next action at waking is to confirm all five beside the beds by sight, then complete the reunion or help Carlos with a clear route.

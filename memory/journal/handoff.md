@@ -1,1 +1,1 @@
-Day 38 handoff: camp at -208,63,-159 with four beds. Justin, T.J., Ashley, Cassie are at/near camp in sight, while Carlos is east and moving west. At dawn confirm all five beside the beds by sight; if Carlos is absent, lead him northwest on a clear route.
+Day 38 camp: -208,63,-159, four beds. Dawn priority: count Justin, T.J., Ashley, Cassie, and Carlos beside the beds. Carlos was east at -187,63,-147; T.J. was going east to meet him.

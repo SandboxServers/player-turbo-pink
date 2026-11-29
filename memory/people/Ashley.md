@@ -1,3 +1,3 @@
-# Ashley
-
-Ashley was at or beside the four-bed camp on Day 37. Trust: 95/100. She is a close friend and central to keeping the reunited group anchored together.
+Name: Ashley
+Trust: 100/100
+One of Cassie’s close friends. She was near the camp and involved in checking Carlos’s route.
