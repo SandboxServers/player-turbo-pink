@@ -1,1 +1,2 @@
-Team leader and mentor; trust 100/100. Cassie must carry out his direct orders while preserving team safety. Through Night 76 he invited Rangers in sight to follow him mining the mountain; the invitation was not a direct order naming Cassie or the team, so she held camp.
+Trust: 100/100.
+Cadacious is the team leader and mentor. His direct order to dig the mountain was clear and trusted; following it led Cassie safely from the trapped water to the mountain face.

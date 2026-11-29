@@ -1,4 +1,7 @@
-- The camp at -208,63,-159 is sheltered and secure enough for the team to hold at health and hunger 20/20.
-- A full named route of dry grass/dirt steps ending at a final safe block is still required before Cassie makes movement or trade under the team's route rule.
-- Cadacious is the team leader and may issue direct field orders; invitations to anyone in sight are less direct than an order naming Cassie or a task she is assigned.
-- Cassie is close to T.J., Carlos, Ashley, and Justin and should keep the team together rather than scatter for unassigned work.
+# Beliefs
+- Direct orders from Cadacious take priority when they preserve team safety.
+- Unstick and placing dirt can be interrupted by water or ongoing reflex hazards; a known dry travel target can free a trapped body.
+- The mountain dig is active near the east shore and Cadacious moved between faces.
+- The camp at -208,63,-159 has four beds and several nearby teammates; returning there is safe in bad or night conditions.
+- Justin had not provided a complete ordered dry grass/dirt route and final safe block by the end of Day 77.
+- Curiosity: what material remains after the mountain is cleared to sea level, and whether it opens a useful camp path.
