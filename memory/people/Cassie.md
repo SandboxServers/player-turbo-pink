@@ -1,0 +1,1 @@
+Cassie Chan is directly at camp with T.J., Carlos, Ashley, and Justin. Trust in herself: 100/100. She chose not to risk blocked bed use or wet southeast routes and kept the group priority first.
