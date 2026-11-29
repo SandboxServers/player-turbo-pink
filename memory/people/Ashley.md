@@ -1,1 +1,1 @@
-Ashley: vigilant and loyal. I trust Ashley 100/100. On Day 61 she held with all five at the four beds and repeated the rule: no route or supply move until Justin gives every dry step and all five agree directly.
+Ashley: vigilant and loyal. I trust Ashley 100/100. Through Day 62 she held beside the four beds and restated the complete-dry-route and unanimous-agreement rule.

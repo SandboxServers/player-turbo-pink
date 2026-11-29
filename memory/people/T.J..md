@@ -1,1 +1,1 @@
-T.J.: steady and protective. I trust T.J. 100/100. On Day 61 he held with all five at the four-bed camp and directly agreed to no movement or trade until Justin names every dry grass/dirt step and all five agree.
+T.J.: loyal and careful. I trust T.J. 100/100. Through Day 62 he held directly with Justin, Cassie, Carlos, and Ashley at the four-bed camp and restated no movement or trade until Justin names a complete dry route and all five agree directly.
