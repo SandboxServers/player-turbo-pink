@@ -1,1 +1,1 @@
-Held through Day 65 at -208,63,-159. All five 20/20, bread reserve untouched, no movement or trade. Justin has not named a complete route and final safe block; route and unanimous direct agreement gates remain.
+Held Day 66 at the four-bed camp at -208,63,-159. All five remain 20/20, bread reserve untouched, no movement or trade. Route and direct-agreement gates remain unmet. Sleep attempts are blocked; remain at camp and wait.
