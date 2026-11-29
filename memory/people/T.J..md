@@ -1,2 +1,2 @@
 Trust: 95/100
-T.J. was directly present beside the four-bed camp. He searched west for wheat carefully and came back after wet ground made the patch unreachable, reporting that he would stay clear of southeast danger.
+T.J. was directly part of the five held together at the four-bed camp. He favored clear routes, safe supply checks, and keeping the group together rather than risking southeast danger or wet drops.
