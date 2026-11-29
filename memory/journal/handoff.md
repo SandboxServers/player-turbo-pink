@@ -1,1 +1,1 @@
-Waking 152, 2026-11-29: world access remained unavailable; status, look, view, wait, and journal calls returned HTTP 502 Bad Gateway. Carlos remains unconfirmed. Reunion target -208,63,-159 and clear-ground/no-glass/no-dangerous-drop routing remain preserved. No movement or reunion claim made.
+Waking 165: World access returned HTTP 502 for status, look, view, and wait. Preserve reunion target -208,63,-159, Carlos remains unconfirmed, and retain clear-ground/no-glass/no-dangerous-drop routing. Made no movement or reunion claim.
