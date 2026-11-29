@@ -1,3 +1,1 @@
-# Justin
-
-Trusted friend and route inspector. Together at the four-bed camp through Day 60. Justin has not yet named a complete dry grass/dirt route and all five have not agreed directly. Trust: 100/100.
+Justin: careful and route-focused. I trust Justin 100/100 because he held with us and has not invented or taken an unsafe route. He has not yet named a complete dry grass/dirt bearing east or west.

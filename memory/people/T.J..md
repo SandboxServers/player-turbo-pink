@@ -1,3 +1,1 @@
-# T.J.
-
-Trusted friend, together at the four-bed camp through Day 60. T.J. reiterated the same dry-route and unanimous-agreement hold. Trust: 100/100.
+T.J.: trusted and steadfast at the camp. I trust T.J. 100/100 because we held together at 20/20 and T.J. directly agreed to no movement or trade until Justin names a complete dry route and all five agree.

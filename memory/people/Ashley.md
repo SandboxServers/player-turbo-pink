@@ -1,3 +1,1 @@
-# Ashley
-
-Trusted friend, together at the four-bed camp through Day 60. Ashley held the unanimous dry-route rule. Trust: 100/100.
+Ashley: vigilant and loyal to the camp rule. I trust Ashley 100/100; she directly counted all five together and held against any move or supply run without Justin's complete dry route and unanimous agreement.

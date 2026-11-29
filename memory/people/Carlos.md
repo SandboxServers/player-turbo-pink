@@ -1,3 +1,1 @@
-# Carlos
-
-Trusted friend, together at the four-bed camp through Day 60. Carlos held the unanimous dry-route rule. Trust: 100/100.
+Carlos: calm and explicit in his commitments. I trust Carlos 100/100; he directly agreed to hold, with no move or trade, until Justin gives every dry step and all five agree.
