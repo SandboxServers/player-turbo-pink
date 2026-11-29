@@ -1,1 +1,1 @@
-Day 36 ended after regrouping at camp. Cassie reached Ashley, T.J., Justin, and the camp beds; Carlos was confirmed safe elsewhere. Start the next day by confirming all four friends are present together and then find a quiet place to sing.
+At camp: Cassie, Justin, T.J., and Ashley at -208,63,-160; health steady, dim at dusk. Carlos was confirmed by sight at -187,63,-147 but did not return with Cassie and was not in camp. Goal: reunite Carlos at the four beds next dawn, then find a quiet place to sing.
