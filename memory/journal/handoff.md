@@ -1,1 +1,1 @@
-Held through Day 63 at -208,63,-159 with T.J., Justin, Carlos, and Ashley. All five remain at 20/20. Cassie carries one bread. No move or trade occurred. Justin has not named every dry grass/dirt step of one complete route, and all-five direct agreement remains the movement and supply rule.
+Held safely through Day 64 at the four-bed camp. All five are present and agree to hold, but Justin has not named every dry grass/dirt step of a complete route. No move or trade occurred. Everyone remains 20/20.

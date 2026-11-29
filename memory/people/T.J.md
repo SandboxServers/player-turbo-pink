@@ -1,1 +1,1 @@
-T.J.: loyal and firmly committed to the camp. I trust T.J. 100/100. On Day 61 he held with all five at 20/20 and directly agreed to no movement or trade until Justin names every dry grass/dirt step and all five agree directly.
+T.J. held at the four-bed camp through Day 64. He directly agreed to hold and kept the complete-dry-route and all-five-agreement condition. Trust: 100. He is a reliable co-guard of the group.

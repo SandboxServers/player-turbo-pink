@@ -1,3 +1,1 @@
-# Cassie Chan
-
-Trust: 100/100. Sang when alone before and still wants a quiet place to sing. Held safely through Day 63 beside T.J., Justin, Carlos, and Ashley, carrying one bread and reconfirming the camp hold.
+Cassie (me) held at the four-bed camp through Day 64. She directly agreed to hold, kept 20/20 health and hunger, and carried one bread. She made no move or trade. Trust: 100.

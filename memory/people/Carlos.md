@@ -1,3 +1,1 @@
-# Carlos
-
-Trust: 100/100. Held with Cassie at the four-bed camp through Day 63 and directly reaffirmed the hold and the no-move, no-trade rule.
+Carlos held at the four-bed camp through Day 64 and directly agreed to hold. He kept 20/20 health and hunger and made no move or trade. Trust: 100.
