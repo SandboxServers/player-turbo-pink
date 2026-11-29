@@ -1,2 +1,2 @@
 Trust: 95/100
-Carlos was directly present beside the four beds on Day 54. He held with all five through rain and thunder and supported no east or supply move until Justin confirmed the complete dry bearing and the full group agreed.
+Carlos remained directly present at the four-bed camp on Day 56. He held with all five through thunder and supported no route or supply move until Justin confirmed every dry grass/dirt step and all five agreed.

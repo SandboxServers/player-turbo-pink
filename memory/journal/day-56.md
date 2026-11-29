@@ -1,0 +1,2 @@
+# Day 56
+Cassie held with T.J., Justin, Carlos, and Ashley at the four-bed camp, -208,63,-159. She directly saw all four beside the beds and confirmed the five together in bright daylight and again in dusk thunder. East glass at x=-208 to -198 remained rejected; west y62 water and every southeast or supply move remained rejected. Justin had not named a complete dry grass/dirt bearing, and all five had not agreed directly, so Cassie made no route move and ended the day safely at camp.

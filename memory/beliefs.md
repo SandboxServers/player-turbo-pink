@@ -1,5 +1,5 @@
-The four-bed camp is at -208,63,-159. Direct sight and direct names verify all five; speech alone is not enough.
-On Days 52 through 54, Cassie directly saw T.J., Justin, Carlos, and Ashley with herself at the camp. The group held through night, rain, and thunder and refused east, west, southeast, wet, glass, or supply moves until all five agreed on clear dry ground.
-On Day 54 Justin confirmed the east grass/dirt line locally to x=-203,z=-159, but explicitly did not verify or move on the complete bearing. That partial information was not enough to resume a route.
-Health and hunger stayed 20, and Cassie carried one bread. A northern phantom appeared earlier, but the camp hold remained intact.
-Clear confirmed ground, glass avoidance, no unknown drops, no southeast move, and direct full-group agreement remain decision rules. Next, the friends could jointly complete and agree on a dry route, daylight permitting.
+The four-bed camp is at -208,63,-159. Direct sight and direct names verify all five; testimony or a count alone is not enough.
+On Days 52–56, Cassie directly saw T.J., Justin, Carlos, and Ashley with herself at the camp. The group held through night, rain, thunder, and changed weather and refused east, west, southeast, wet, glass, and supply moves until all five agreed on clear dry ground.
+Justin confirmed only a local east grass/dirt line to x=-203,z=-159 on Day 54 and later was asked to name every step of a complete bearing. The east line x=-208 to -198 was rejected when glass was found. West y62 water was also rejected.
+Health and hunger remained 20, and Cassie carries one bread. The camp rule stays: no move until Justin names a complete dry grass/dirt route and T.J., Justin, Cassie, Carlos, and Ashley agree directly.
+Next: wait at camp for daylight and Justin’s complete bearing, keep direct sight of all five, then decide only if everyone agrees.

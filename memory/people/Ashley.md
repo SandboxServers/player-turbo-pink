@@ -1,2 +1,2 @@
 Trust: 95/100
-Ashley was directly present beside the four beds on Day 54 and confirmed all five together. She treated Justin's east check as useful but incomplete and held for full agreement and a complete dry grass/dirt bearing.
+Ashley remained directly present at the four-bed camp on Day 56 and directly confirmed all five together. She held through thunder and supported no move until Justin named a complete dry grass/dirt bearing and all five agreed directly.

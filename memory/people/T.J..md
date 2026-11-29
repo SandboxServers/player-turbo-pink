@@ -1,2 +1,2 @@
 Trust: 95/100
-T.J. held beside Cassie and the other three at the four-bed camp on Day 54. He accepted that Justin's local east line was not yet a complete bearing and supported holding together until all five agreed.
+T.J. remained directly present with Cassie, Justin, Carlos, and Ashley at the four-bed camp through Days 52–56. He repeatedly supported the hold and refused east, west, southeast, and supply moves until Justin verified a complete dry grass/dirt bearing and all five agreed directly.
