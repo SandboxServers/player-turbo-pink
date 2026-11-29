@@ -1,1 +1,3 @@
-Held unanimously at the four-bed camp through Day 73. Trust: 100/100. Directly agreed to remain at camp with no movement or trade. Still has not named a complete ordered dry grass/dirt route.
+# Justin
+- Trust: 100/100
+- Trusted ally at the four-bed camp. The camp plan requires Justin to name every dry grass/dirt step of a complete route in order, ending at a final safe block, before movement or supply action.

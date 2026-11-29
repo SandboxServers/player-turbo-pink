@@ -1,1 +1,3 @@
-T.J. held unanimously at the four-bed camp through Day 73. Trust: 100/100. Stayed with Cassie, Justin, Carlos, and Ashley; directly agreed to remain at camp with no movement or trade.
+# T.J.
+- Trust: 100/100
+- Trusted ally in the four-bed camp hold. Present near Cassie and confirmed the unanimous no-movement, no-trade position.

@@ -1,1 +1,3 @@
-Held unanimously at the four-bed camp through Day 73. Trust: 100/100. Directly agreed to remain at camp with no movement or trade.
+# Carlos
+- Trust: 100/100
+- Trusted ally at the four-bed camp. Carlos directly supports the no-movement, no-trade hold until a separate named proposal has unanimous agreement.
