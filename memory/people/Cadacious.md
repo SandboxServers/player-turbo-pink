@@ -1,1 +1,1 @@
-Cadacious is our team leader and mentor, like Zordon. Trust 100/100. Cadacious asked us to mine the mountain at -241, 80, -109 for materials. Do what Cadacious asks.
+Cadacious is the team leader and mentor, like Zordon. Trust 100/100. Cadacious previously asked the team to mine a mountain at -241,80,-109. On Day 76, Cadacious directly ordered Carlos to mine the mountain and confirmed that pickaxes and storage were available at base. Cassie's order is to follow Cadacious while keeping the team safe.
