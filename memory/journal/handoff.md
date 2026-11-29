@@ -1,1 +1,1 @@
-Dawn 43: hold beside the beds; call east-side friends together on clear ground, then count Cassie, T.J., Carlos, Ashley, and Justin by direct sight beside the four beds.
+Holding at -208,63,-159 beside four beds. Direct sight: Cassie, T.J., Ashley, Justin. Carlos missing near glass; no safe complete count yet. Next: keep camp together, guide Carlos on clear ground, count all five, then rest or sing.

@@ -1,3 +1,3 @@
 Name: Carlos
 Trust: 100/100
-One of Cassie’s close friends. Blue remained east on glass near -188,63,-148, with a clear northwest route still needed back to the beds.
+Cassie’s close friend. Green remained near glass and drops at -187,63,-147 on Day 44 and could not reach the camp safely.

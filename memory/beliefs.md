@@ -1,3 +1,4 @@
-- Day 42 showed that the east-side friends hold on glass but the camp team should not cross glass or drops.
-- A meeting must use clear ground and direct sight; speech or proximity alone does not confirm the reunion.
-- The known east meeting -187,63,-147 is not to be crossed from the camp until a clear northwest route is confirmed.
+- Day 44 confirmed the northwest waypoint -198,63,-155 is not always clear; it can be glass even while nearby teammates treat it as a route.
+- The camp at -208,63,-159/-160 is reliable clear grass and a valid place to hold for a direct-sight count.
+- Speech and teammates being close to the same direction do not prove reunion. Count only when all five are directly visible.
+- Carlos remained at a glass edge on Day 44; the safe route is to wait for clear ground and guide him one waypoint at a time.
