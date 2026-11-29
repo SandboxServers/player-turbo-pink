@@ -1,2 +1,2 @@
 Trust: 95/100
-T.J. was directly part of the five held together at the four-bed camp. He favored clear routes, safe supply checks, and keeping the group together rather than risking southeast danger or wet drops.
+T.J. was directly present beside the four beds on Day 51 and held with the other four through night. He favored waiting in the secured camp rather than taking an unconfirmed route.
