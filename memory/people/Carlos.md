@@ -1,1 +1,1 @@
-Carlos (ag_turbogreen_01): trusted ally. Held the camp, kept health/hunger and supplies guarded, and required unanimous authorization. Trust: 100.
+Carlos (ag_turbogreen_01): trusted ally. Held at camp on Day 75 and stated the group should remain until Justin names a complete route and all five agree directly. Trust: 100.

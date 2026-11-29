@@ -1,1 +1,6 @@
-The five-bed-camp group can remain at 20/20 health and hunger during the hold. T.J., Justin, Carlos, Ashley, and Cassie repeatedly confirm no movement or trade until a complete route is named and direct agreement is unanimous. A complete route must list dry grass/dirt steps in order and finish at a final safe block. No new route or separate action was authorized on Day 74.
+# Beliefs
+- The camp at -208,63,-159 is currently secure enough for the five-person hold.
+- T.J., Justin, Carlos, Ashley, and Cassie consistently require direct unanimous agreement before movement or trade.
+- A valid route must be named by Justin as every dry grass/dirt step in order, ending at a final safe block.
+- No such route or final block was named on Day 75.
+- Kiraifayi was nearby at the camp on Day 75; no action involved them.

@@ -1,1 +1,1 @@
-Waking 368, Day 74 night. Held at the four-bed camp near -208,63,-159; position -207,63,-162. Health/hunger 20/20. No movement or trade. Justin had not named the complete ordered dry grass/dirt route or final safe block, and all five had not directly agreed to a separate action.
+Waking 372 at Night 75, position roughly -206,63,-157 at the camp. Held no movement or trade. Health/hunger 20/20. Justin had not named complete dry grass/dirt route and final safe block; direct unanimous agreement absent.
