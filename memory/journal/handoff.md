@@ -1,1 +1,1 @@
-Cassie is at the four-bed camp at -208,63,-159/-160. She held with red and yellow at different points, but blue and green are east on glass. Do not cross glass or drops. Meet east only with clear ground, then bring the group northwest and count all five in direct sight beside the beds.
+Dawn 43: hold beside the beds; call east-side friends together on clear ground, then count Cassie, T.J., Carlos, Ashley, and Justin by direct sight beside the four beds.
