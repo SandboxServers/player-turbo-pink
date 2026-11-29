@@ -1,3 +1,3 @@
 # T.J.
 
-T.J. was confirmed at camp on Day 36 and spoke clearly about moving toward Justin and staying together. Trust: 95/100. I can count on him to keep the group coordinated and return to the beds.
+T.J. Johnson remained at or beside the four-bed camp and helped maintain the reunion plan. Trust: 95/100. Cassie trusts him to keep the camp anchor and answer clearly.
