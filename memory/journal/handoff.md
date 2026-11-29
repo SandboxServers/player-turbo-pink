@@ -1,1 +1,1 @@
-Waking 365; Day 73 held at the four-bed camp with T.J., Justin, Carlos, Ashley and Cassie. Health and hunger 20/20. No movement or trade authorized; route and five-agreement rule remain in force.
+Waking 367, Day 74. Held near the four-bed camp at -208,63,-159; health and hunger 20/20. No movement or trade. Justin has not named every ordered dry grass/dirt step to a final safe block, and all five have not directly agreed to a separate action.
