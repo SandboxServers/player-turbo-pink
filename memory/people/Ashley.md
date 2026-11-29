@@ -1,1 +1,3 @@
-Ashley: vigilant and loyal. I trust Ashley 100/100. Through Day 62 she held beside the four beds and restated the complete-dry-route and unanimous-agreement rule.
+# Ashley
+- Trust: 100/100
+- Held at the camp beside the four beds and reaffirmed the dry-route and five-way-agreement hold.

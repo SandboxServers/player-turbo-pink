@@ -1,1 +1,3 @@
-Justin: route-focused and careful. I trust Justin 100/100. Through Day 62 he remained at the four-bed camp with all five but had not named every dry grass/dirt step of one complete route.
+# Justin
+- Trust: 100/100
+- Remained at the camp. The group is holding until Justin names every dry grass/dirt step of one complete route and all five agree directly.
