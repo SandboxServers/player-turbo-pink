@@ -1,2 +1,2 @@
 Trust: 95/100
-Justin was directly present beside the four beds on Days 52 and 53. He held with the group through dusk and night and opposed wet, unknown, or southeast movement until a dry route was agreed.
+Justin was directly present beside the four beds on Day 54. He confirmed only the local east line to x=-203,z=-159 as clear grass/dirt and explicitly did not call the whole bearing complete or move; he favors full-group agreement.

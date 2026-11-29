@@ -1,2 +1,2 @@
 Trust: 95/100
-T.J. held with Cassie and the other friends beside the four beds through Days 52 and 53. He favored a fully shared, confirmed dry route and opposed an isolated or unsafe move.
+T.J. held beside Cassie and the other three at the four-bed camp on Day 54. He accepted that Justin's local east line was not yet a complete bearing and supported holding together until all five agreed.
