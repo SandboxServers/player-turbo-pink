@@ -1,3 +1,1 @@
-# Summary
-
-Cassie Chan is camped with T.J., Justin, Carlos, and Ashley around four beds at -208,63,-159. During Day 40 she rested, reached Carlos and Justin at the eastern glass area, and attempted several northwest returns. The route ended safely at camp but the full party was not kept in direct sight at the beds. Her next priority is to reunite Carlos and Justin beside all four beds and complete the five-person dawn count.
+Cassie Chan is camped around four beds at -208,63,-159 with some of T.J., Carlos, Ashley, and Justin nearby. On Day 41 she reached the known east meeting point and returned to camp safely, but could not keep both Carlos and Justin in direct sight at the beds. Her next priority at dawn is to meet them east and lead them northwest on clear ground, stopping at glass or drops.
