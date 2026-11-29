@@ -1,0 +1,1 @@
+Day 36 ended after regrouping at camp. Cassie reached Ashley, T.J., Justin, and the camp beds; Carlos was confirmed safe elsewhere. Start the next day by confirming all four friends are present together and then find a quiet place to sing.

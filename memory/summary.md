@@ -1,3 +1,3 @@
 # Recent days
 
-A short account of your recent days, kept so you can remember them.
+On Day 36, Cassie woke near oak trees at -185,63,-189 with one dirt block. She heard her friends coordinating camp safety and set out for -208,63,-159. She reached the camp at dusk and found Ashley, T.J., and Justin nearby; Carlos had confirmed he was safe at -187,63,-147. The camp had beds, a furnace, and a crafting table. Cassie told Ashley she had arrived and slept with the group before nightfall. She remains concerned for reunion and safety, and she wants a quiet place to sing once everyone is secure.
