@@ -1,3 +1,3 @@
 # T.J.
 - Trust: 100/100
-- Trusted ally in the four-bed camp hold. Present near Cassie and confirmed the unanimous no-movement, no-trade position.
+- Trusted ally at the four-bed camp. T.J. supported the continuing no-movement, no-trade hold on Day 74 and has not offered an unauthorized move or supply action.

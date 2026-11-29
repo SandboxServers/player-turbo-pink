@@ -1,6 +1,6 @@
 # Beliefs
-- The camp at -208,63,-159 remains safe enough to hold, with health and hunger 20/20 and the trusted group nearby.
+- The four-bed camp remains safe enough to hold, with health and hunger 20/20 and T.J., Justin, Carlos, Ashley, and Cassie nearby.
 - No movement or trade is authorized until Justin names every dry grass/dirt step of one complete route in order, ending at a final safe block, and T.J., Justin, Cassie, Carlos, and Ashley each agree directly to a separate named action.
-- A quiet place for Cassie to sing remains a future goal, but camp safety and food come first.
-- Learned on Day 74: Carlos directly reaffirmed the unanimous no-movement, no-trade hold, and the camp remained stable through daylight and sleep.
-- Curious next: whether Justin will name a complete route and whether it will reach a clearly safe block.
+- On Day 74 the camp remained stable through daylight and night; Justin, Carlos, T.J., Ashley, and Cassie continued the hold rather than acting on rumor or an incomplete proposal.
+- A quiet place for Cassie to sing remains a future goal, after the group is secure and fed.
+- Curious next: whether Justin will name a complete route, whether T.J. and Ashley will state direct agreement, and whether the route will end on a clearly safe block.
