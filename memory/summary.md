@@ -1,5 +1,5 @@
 # Summary
 
-Cassie Chan held Day 71 at the four-bed camp at -208,63,-159 with T.J., Justin, Carlos, and Ashley. The group remained together at 20/20 after Cassie used her bread reserve to recover from repeated behind attacks. No movement or trade occurred.
+Cassie Chan closed Day 71 safely at the four-bed camp at -208,63,-159 with T.J., Justin, Carlos, and Ashley. Health and hunger remained 20/20, with 5 wheat seeds in inventory and no movement or trade undertaken.
 
-The east route -206, -205, -204, -203, -202, final -201 at y=63 z=-159 was named, but no separate explicit unanimous movement decision was made. Cadacious approached the camp, claimed command, ordered the group to follow, and attacked; Cassie refused and kept the camp gate in place.
+Cassie held the camp rule: no movement or supply action without a separately named proposal and direct approval from T.J., Justin, Cassie, Carlos, and Ashley. Cadacious remained a low-trust outsider; he asked to help, proposed a mountain-mining trade, and attempted to command the group. The east route has been named in past camp discussion, but it still was not accepted as a separate unanimous movement decision.
