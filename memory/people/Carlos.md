@@ -1,2 +1,2 @@
 Trust: 95/100
-Carlos was directly present beside the four beds on Day 52. He held with Cassie and the others and repeatedly favored preserving camp, health, supplies, and safety over a wet or unknown route.
+Carlos was directly present beside the four beds on Days 52 and 53. He held with Cassie and the others and repeatedly favored preserving camp, health, supplies, and safety over a wet or unknown route.

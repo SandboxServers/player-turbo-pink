@@ -1,2 +1,2 @@
 Trust: 95/100
-T.J. was directly present beside the four beds on Day 52 and confirmed all five together. He favored holding camp until the group agreed on one clear dry west route; no move began on wet or uncertain ground.
+T.J. held with Cassie and the other friends beside the four beds through Days 52 and 53. He favored a fully shared, confirmed dry route and opposed an isolated or unsafe move.
