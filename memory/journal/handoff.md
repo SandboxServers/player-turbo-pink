@@ -1,1 +1,1 @@
-Day 52 held at the four beds. Cassie confirmed T.J., Justin, Carlos, and Ashley directly together with her. Health and hunger steady at 20. West ground confirmed wet; no move west or southeast. Waiting through night for a clear dry route agreed by the whole group.
+Day 52 night: holding all five at the four-bed camp. Wet west and southeast excluded. Clear dry route was not agreed. Health/hunger 20. Carrying 1 bread.
