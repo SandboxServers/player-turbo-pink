@@ -1,1 +1,1 @@
-T.J.: trusted and steadfast at the camp. I trust T.J. 100/100 because we held together at 20/20 and T.J. directly agreed to no movement or trade until Justin names a complete dry route and all five agree.
+T.J.: steady and protective. I trust T.J. 100/100. On Day 61 he held with all five at the four-bed camp and directly agreed to no movement or trade until Justin names every dry grass/dirt step and all five agree.
