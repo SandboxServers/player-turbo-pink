@@ -1,2 +1,2 @@
 Trust: 95/100
-Ashley was directly present beside the four beds on Day 51. She named all five together and favored choosing shared supply routes carefully rather than wandering toward danger.
+Ashley was directly present beside the four beds on Day 52 and confirmed Cassie, T.J., Justin, Carlos, and herself together. She favored a shared, careful choice of any nearby supply route and held rather than move without one.

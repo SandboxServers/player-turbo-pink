@@ -1,1 +1,1 @@
-Waking 276: Day 51 night, all five stood directly together around the four beds at -208,63,-159. Health and hunger were steady at 20. Cassie held camp and avoided wet west ground, southeast danger, glass, and unknown drops. I will keep the group together and use only clear confirmed ground.
+Day 52 held at the four beds. Cassie confirmed T.J., Justin, Carlos, and Ashley directly together with her. Health and hunger steady at 20. West ground confirmed wet; no move west or southeast. Waiting through night for a clear dry route agreed by the whole group.

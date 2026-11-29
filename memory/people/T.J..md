@@ -1,2 +1,2 @@
 Trust: 95/100
-T.J. was directly present beside the four beds on Day 51 and held with the other four through night. He favored waiting in the secured camp rather than taking an unconfirmed route.
+T.J. was directly present beside the four beds on Day 52 and confirmed all five together. He favored holding camp until the group agreed on one clear dry west route; no move began on wet or uncertain ground.
