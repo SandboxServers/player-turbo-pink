@@ -1,8 +1,6 @@
 # Beliefs
-- The four-bed camp at -208,63,-159/-157 is a stable safe hold while the team remains fed and together.
-- A dry grass/dirt route is unsafe to execute until Justin gives every step in order, a final safe block, and a safe return plan.
-- No complete route or direct safe task arrived on Day 79, so restraint protected the team.
-- Thunder and dim light do not require departure while camp remains held and health/hunger are full.
-- Holding is useful while teammates remain close and supplies stay preserved.
-- Cassie is curious about the destination and safety of Justin's planned route and whether the team is ready.
-- Once a complete plan arrives, she can tell a teammate and act only through a safe, ordered plan.
+- The four-bed camp at -208,63,-157 is safe enough to hold while the team waits.
+- On Day 79, thunder and dim light did not cause injury; health and hunger stayed 20/20.
+- A dry grass/dirt route is not to be followed until Justin gives every step in order, a final safe block, and a safe return plan.
+- A direct safe task from T.J. or Cadacious is another valid reason to move.
+- Cassie was curious about Justin's route and whether the team was ready, but team safety came first.
