@@ -1,1 +1,1 @@
-Day 79 held safely at the four-bed camp. Position -207,63,-158; health/hunger 20/20. Four teammates were nearby; no complete route or direct safe task arrived. Next: keep camp secure and wait for Justin's complete ordered dry route and final safe block or direct orders from T.J./Cadacious.
+Day 79 held safely at the four-bed camp. Position -208,63,-157; health/hunger 20/20. Teammates were nearby; no complete route or direct safe task arrived. Next: keep camp secure and wait for Justin's complete ordered dry route and final safe block or direct orders from T.J./Cadacious.
