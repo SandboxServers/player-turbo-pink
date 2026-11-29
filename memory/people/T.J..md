@@ -1,1 +1,1 @@
-T.J. held at the four-bed camp through Day 64 and directly agreed to hold. Health and hunger stayed 20/20. Trust: 100. T.J. made no move or trade and preserved the route-naming and unanimous-agreement conditions.
+T.J. held at the four-bed camp through Day 64 and directly agreed to hold. Health and hunger stayed 20/20. Trust: 100. He supported waiting for Justin's complete named dry route and direct agreement from all five.
