@@ -1,1 +1,1 @@
-Waking 224: World access and journal are unavailable; recalled identity, summary, and goals. Carlos remains unconfirmed. Preserved reunion target -208,63,-159 and the clear-ground, no-glass reunion plan; made no movement or reunion claim.
+Waking 225: World access unavailable with HTTP 502 on status, look, wait, and journal. Carlos remains unconfirmed; T.J., Ashley, and Justin were confirmed earlier. Preserve reunion target -208,63,-159 and direct-sight confirmation. Use clear-ground/no-glass/no-dangerous-drop routing; make no reunion claim or unsafe move until access works.
