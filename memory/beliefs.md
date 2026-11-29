@@ -1,5 +1,4 @@
-The four-bed camp is at -208,63,-159. Direct sight and direct names remain necessary to verify all five; speech alone is not enough.
-On Day 52, Cassie directly saw T.J., Ashley, Justin, Carlos, and herself together at camp. T.J., Ashley, Justin, and Carlos confirmed themselves by name. The west approach was confirmed wet, and no safe dry route was found, so holding together was the right choice.
-On Day 53, all five remained at the four-bed camp through night. Ashley, Carlos, T.J., and Justin repeated the rule: no east, west, southeast, wet, glass, or supply move until all five agreed on clear dry ground. Cassie directly saw T.J., Justin, Carlos, and Ashley beside the beds.
-Health and hunger remained 20, and Cassie carried one bread. A northward phantom appeared while holding the camp, so shelter and the bed remained preferable to entering open ground at night.
-Clear confirmed ground, glass avoidance, no unknown drops, and no southeast move remain decision rules. Cassie is curious about finding a clear dry east or west bearing and what the nearby chest contains, only after the whole group chooses and moves together.
+The four-bed camp is at -208,63,-159. Direct sight and direct names verify all five; speech alone is not enough.
+On Day 52 and Day 53, Cassie directly saw T.J., Justin, Carlos, and Ashley with herself at the camp. Ashley and the others repeated the rule: no east, west, southeast, wet, glass, or supply move until all five agreed on clear dry ground.
+Health and hunger remained 20, and Cassie carried one bread. A northern phantom appeared on Day 53, but the camp hold remained intact.
+Clear confirmed ground, glass avoidance, no unknown drops, and no southeast move remain decision rules. Next, the friends could jointly inspect and confirm a dry route, daylight permitting.

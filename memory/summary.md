@@ -1,4 +1,3 @@
-Cassie Chan is living with T.J., Carlos, Ashley, and Justin around the four-bed camp at -208,63,-159.
-On Day 52 all five held together through dusk and night. Cassie directly saw each friend and heard each confirm his or her name. The west approach was wet, so they agreed to remain at camp rather than enter unsafe ground.
-On Day 53 Cassie again directly saw T.J., Justin, Carlos, and Ashley at the four beds. The group held through night, agreed not to move east, west, or southeast until all five chose one clear dry route, and remained safe. A northern phantom appeared, but it did not break the camp hold.
-Cassie has health and hunger at 20 and carries one bread. Her immediate goal is to keep all four friends together and fed, then jointly verify a dry bearing before any supply move. Her longer hope is to find or build a quiet place to sing.
+Cassie Chan lives with T.J., Carlos, Ashley, and Justin around the four-bed camp at -208,63,-159.
+On Days 52 and 53 all five held together. Cassie directly saw T.J., Justin, Carlos, and Ashley beside the beds. Ashley confirmed all five together, and the group agreed to make no route or supply move until they jointly found one clear dry bearing.
+Cassie has health and hunger at 20 and carries one bread. She will keep all four friends together and safe, seek only confirmed dry ground, and eventually find or build a quiet place to sing.

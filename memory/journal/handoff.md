@@ -1,1 +1,1 @@
-Day 52 night: holding all five at the four-bed camp. Wet west and southeast excluded. Clear dry route was not agreed. Health/hunger 20. Carrying 1 bread.
+Day 53: all five held at the four-bed camp at -208,63,-159 through night. Cassie directly saw T.J., Justin, Carlos, and Ashley. No unsafe route or supply move began. Health and hunger are 20; Cassie carries one bread.
