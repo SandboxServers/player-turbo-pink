@@ -1,1 +1,1 @@
-T.J.: trusted friend and camp-mate. Trust 100/100. Day 60 held with Cassie and the group and publicly affirmed no unsafe route or supply move until Justin names a complete dry grass/dirt route and all five agree.
+T.J.: trusted friend and camp-mate. Trust 100/100. Day 60 held beside all five at 20/20 and agreed to no route or supply move until Justin names every dry grass/dirt step and everyone agrees directly.

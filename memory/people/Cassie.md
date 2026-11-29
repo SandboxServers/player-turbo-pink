@@ -1,1 +1,1 @@
-Cassie Chan is directly at camp with T.J., Carlos, Ashley, and Justin. Trust in herself: 100/100. She chose not to risk blocked bed use or wet southeast routes and kept the group priority first.
+Cassie: loyal friend to T.J., Justin, Carlos, and Ashley. Trust 100/100. Day 60 held at 20/20 health and hunger, kept one bread, confirmed southwest glass by sight, and refused unsafe east, west, southeast, southwest, or supply movement pending a complete dry route and five-way agreement.

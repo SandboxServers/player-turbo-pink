@@ -1,1 +1,1 @@
-Justin: trusted friend and route scout. Trust 100/100. Day 60 found glass on/east of the south/east approach and had not named a complete dry grass/dirt route. We continue to hold for his exact step-by-step route and unanimous agreement.
+Justin: trusted friend and route scout. Trust 100/100. Day 60 held with all five and found glass on/east of the south/east approach. He had not named a complete dry grass/dirt route; southwest glass was also confirmed. We continue to hold for his exact step-by-step route and unanimous agreement.
