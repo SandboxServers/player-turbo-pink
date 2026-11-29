@@ -1,1 +1,1 @@
-Carlos (ag_turbogreen_01): trusted ally. Held at camp on Day 75 and stated the group should remain until Justin names a complete route and all five agree directly. Trust: 100.
+Carlos (ag_turbogreen_01): trusted ally. Held at camp through Day 75 and repeated the no-movement/no-trade guard until Justin names a complete route and all five agree directly. Trust: 100.
