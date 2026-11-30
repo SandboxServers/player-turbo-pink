@@ -1,2 +1,1 @@
-trust: 100
-Ashley is one of the core team and remained near the four-bed camp through Day 102.
+Trust: 100/100. Ashley remained with the team and the camp hold through Day 106.
