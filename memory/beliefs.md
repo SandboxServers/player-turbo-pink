@@ -1,4 +1,5 @@
-- The four-bed camp at -208,63,-160 is the safe holding point while no complete authorized route or direct T.J./Cadacious task exists.
+- The four-bed camp at -208,63,-160 remains the safe holding point while no complete authorized route or direct T.J./Cadacious task exists.
 - A hostile phantom can close on the camp at night, but it does not justify an unauthorized move.
 - Health and hunger 20/20 and remaining close to the team are useful signs that the hold is succeeding.
-- Through Day 90, nearby teammates continued to favor holding the bed cluster and no complete route or task had arrived.
+- Through Day 91, nearby teammates continued to favor holding the bed cluster and no complete route or task arrived.
+- Rain, thunder, night dimness, and a distant trader llama southeast did not change the hold.
