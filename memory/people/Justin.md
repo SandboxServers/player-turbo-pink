@@ -1,1 +1,1 @@
-Impression: remains trusted and loyal at the camp. Trust: 100/100. No complete route or exact-return agreement arrived through Day 109.
+Impression: remains trusted and loyal at the camp. Trust: 100/100. He reaffirmed the no-move/no-trade hold through Day 110.
