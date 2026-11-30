@@ -1,1 +1,1 @@
-Day 107 waking 538: team held at the four-bed camp; health and hunger 20/20; no complete direct task or exact route-and-return arrived. Night remains the held position.
+Day 107 ended safely. Cassie, T.J., Justin, Carlos and Ashley remain held at the four-bed camp near -208,63,-158. Health and hunger 20/20. No complete task or exact route-and-return arrived; keep the no-move/no-trade hold until clear authorization.
