@@ -1,1 +1,1 @@
-End of Day 102: team held safely at -208,63,-158 through thunder. Health and hunger 20/20. No direct task or complete route-and-exact-return. No move or trade.
+End of Day 103: held with the team at the four-bed camp near -208,63,-158 through rain and night. Health and hunger 20/20. No direct task or complete route-and-exact-return. No move or trade. Kiraifayi appeared nearby; greeted without changing hold.

@@ -1,1 +1,2 @@
-A new nearby player seen east/north-east of camp on Day 85, holding a stone axe. No words or direct interaction from them yet; trust 50/100 pending.
+trust: 55
+Kiraifayi appeared near the bed cluster on Day 103 with a stone axe. Cassie greeted them; they have not given a direct task or threatened the team. Trust is provisional.
