@@ -1,1 +1,1 @@
-Day 111 hold: Cassie remained at the bed cluster in the -190/-188 area. Health/hunger 20/20, calm teammates nearby. No complete authorization, exact route-and-return, or direct safe task arrived; no move or trade. A rest intent completed; Cassie remains ready for direct address or danger.
+Day 111 held safely at the bed cluster near -190,63,-159. Health and hunger 20/20. No complete authorization or exact safe route-and-return arrived; no move or trade. Continue holding unless directly addressed with a complete safe task or the team has exact agreed return.
