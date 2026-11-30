@@ -1,1 +1,1 @@
-Held Night 93 at the -208,63,-160 four-bed camp with the team. No authorized move or trade; next action remains only complete route-and-return authorization or direct safe task.
+Held Night 93 safely at the -208,63,-160 camp. Team nearby, health and hunger steady. No move or trade; resume only complete authorization or direct safe task.
