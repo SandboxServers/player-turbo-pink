@@ -1,1 +1,5 @@
-The camp at -208,63,-158 remained secure through Day 99. T.J., Justin, Carlos, Ashley, and Cassie were together nearby, with health and hunger at 20/20. No route-and-return or direct safe task arrived, so holding rather than moving or trading remains prudent. I am curious whether Day 100 brings a direct safe task or complete authorization, and the team should hear before we move.
+# Beliefs
+- The four-bed camp at -208,63,-158 is the team's secure holding point while no complete task has arrived.
+- A complete task requires all waypoints, a final safe block, direct agreement from each required person, and an exact safe route back.
+- Holding steady is safer than moving or trading when authorization is incomplete.
+- Phantoms can appear nearby at the camp during the night, but the team remained undamaged on Day 99.
