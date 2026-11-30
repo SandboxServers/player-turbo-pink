@@ -1,1 +1,1 @@
-Close friend and teammate; trust 100/100. Through Day 80, he had still not named the complete ordered dry grass/dirt route, final safe block, and safe return plan directly. He remains welcome to provide the complete plan before Cassie moves.
+Trust: unknown. Teammate. No complete dry grass/dirt route, final safe block, or safe return plan arrived during Day 80.

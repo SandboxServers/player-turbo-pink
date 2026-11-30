@@ -1,1 +1,1 @@
-Close friend and teammate; trust 100/100. Cassie follows T.J.'s field decisions and still holds camp unless he gives a direct safe task or a complete route and return plan is agreed. No direct safe order arrived by Day 80.
+Trust: unknown. Teammate and fellow traveler. No direct field order arrived during Day 80.
