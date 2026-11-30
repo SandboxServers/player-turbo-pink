@@ -1,1 +1,1 @@
-Holding the bed cluster at -189,63,-159 through Day 109 night/rain. Health and hunger 20/20. Team is nearby. No direct authorization or complete route-and-return; continue no-move/no-trade.
+Holding bed cluster at -190,63,-159 through Day 109 night/clear. Health and hunger 20/20. Team near. No direct authorization or complete route-and-return; no move or trade.
