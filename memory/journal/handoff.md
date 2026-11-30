@@ -1,1 +1,1 @@
-End of Day 103: held with the team at the four-bed camp near -208,63,-158 through rain and night. Health and hunger 20/20. No direct task or complete route-and-exact-return. No move or trade. Kiraifayi appeared nearby; greeted without changing hold.
+Day 104 held with T.J., Justin, Carlos, and Ashley at/near the four-bed camp. No complete route-and-exact-return or direct safe task arrived. Health and hunger 20/20. Remaining in camp and ready to sleep.
