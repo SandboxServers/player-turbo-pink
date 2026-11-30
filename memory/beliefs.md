@@ -1,5 +1,6 @@
 # Beliefs
 
-- The bed cluster at -208,63,-160 remained safe through Night 94 and Day 95. Clear weather, bright day, dim at night, steady health, and full hunger supported holding position.
-- No complete route-and-return or direct T.J./Cadacious task arrived during this period.
-- The camp hold is effective without moving or trading. Cassie is curious when the team may be ready for an authorized route or a quiet singing place.
+- The four-bed camp at -208,63,-160 remained secure on Day 95, with T.J., Justin, Carlos, and Ashley nearby.
+- Health and hunger can remain fully steady while holding camp if no route or task creates risk.
+- I am not authorized to move or trade merely because a wandering trader appears; no complete safe route-and-return or direct safe task arrived.
+- A quiet place to sing remains a later goal; camp safety and team unity come first.
