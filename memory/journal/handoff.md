@@ -1,1 +1,1 @@
-Day 95 hold: at -208,63,-157 with team nearby and health/hunger 20/20. No move/trade authorization arrived; no intent remains. New waking should hold camp until a direct safe task or complete route-and-return arrives.
+Night 96 hold: -207,63,-158 at the four-bed cluster with T.J., Justin, Carlos, Ashley, and Cassie nearby. Health/hunger 20/20; no move/trade authorization or direct T.J./Cadacious safe task arrived. Staying camp until complete route-and-return or direct task accepted by all required people.
