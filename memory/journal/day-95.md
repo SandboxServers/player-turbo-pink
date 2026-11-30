@@ -1,0 +1,1 @@
+Waking 481 returned Cassie to the four-bed camp at -208,63,-160. The camp remained secure through clear night with health and hunger at 20/20, and the whole team was nearby. A wandering trader and llamas appeared northwest of camp, but no move or trade was made. No complete route and exact safe return or direct T.J./Cadacious task arrived, so the hold remained in place.
