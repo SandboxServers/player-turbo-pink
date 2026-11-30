@@ -1,1 +1,1 @@
-Waking 474: held camp at -208,63,-160 through Night/Day 94. Health/hunger 20/20. No complete route, final safe block, exact return, direct agreements, or T.J./Cadacious task; no move or trade. Slept safely.
+Held safely through Night/Day 94 at the four-bed camp -208,63,-160. No route, final safe block, exact return, direct agreements, or T.J./Cadacious task; no move or trade. Health/hunger 20/20. Slept with the team.
