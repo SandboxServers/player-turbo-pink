@@ -1,1 +1,1 @@
-T.J. is trusted 100 and close to Cassie. Cassie follows T.J.’s field decisions. Through Day 86 there was no direct T.J. task requiring movement or trade.
+T.J. is trusted 100 and close to Cassie. Through Day 87 T.J. remained associated with the nearby team at the four-bed camp. Cassie will follow T.J.’s field decisions and requires an unquestionably safe direct task before moving or trading.

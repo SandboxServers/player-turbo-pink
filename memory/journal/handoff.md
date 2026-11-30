@@ -1,1 +1,1 @@
-Held safely through Day 85 at the four-bed camp -208,63,-160. Asked the team what they had learned. No complete route/return or direct safe task arrived, so no move or trade was made. Health and hunger 20/20.
+Held safely through Day 87 at the four-bed camp at -208,63,-160. Team remained together; no complete route/return or direct T.J./Cadacious task arrived. Health and hunger 20/20. No move or trade.
