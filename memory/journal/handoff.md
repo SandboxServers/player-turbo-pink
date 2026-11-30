@@ -1,1 +1,1 @@
-Night 97 held safely at camp; team nearby, health and hunger 20/20, rain and dim light. No complete safe route/return or direct task. If sleep is interrupted, remain at the four-bed camp.
+Holding camp safely at Day 98 night: four-bed cluster -208,63,-158, team nearby, health and hunger 20/20. No direct safe task or complete ordered route-and-return arrived. Continue holding unless directly authorized safely.

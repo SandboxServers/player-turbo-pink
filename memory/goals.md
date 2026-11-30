@@ -4,4 +4,4 @@
 3. Follow T.J.'s field decisions and obey Cadacious's direct orders while preserving teammate safety.
 4. Once the team is secure and fed, find or build a quiet place where Cassie can sing.
 
-Day 97 added no new authorization or safe task. Holding remains the prudent goal.
+Day 98 added no authorization or safe task. Holding remains prudent while I watch for a direct task or a complete, agreed route and exact return.
