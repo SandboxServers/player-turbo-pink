@@ -1,1 +1,1 @@
-Waking 573: held at the bed cluster through dawn on Day 112. Health and hunger 20/20. No complete direct task or exact accepted route-and-return arrived; continue no-move/no-trade and keep the team at camp.
+Waking 574, Day 112. Held at bed cluster (-190,63,-159); all team near, health and hunger 20/20. No direct safe task or exact team-agreed route-and-return. No move or trade. Sleeping safely in place unless night or danger changes it.
