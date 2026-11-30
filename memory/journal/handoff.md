@@ -1,1 +1,1 @@
-Held safely through Night/Day 94 at the four-bed camp -208,63,-160. No route, final safe block, exact return, direct agreements, or T.J./Cadacious task; no move or trade. Health/hunger 20/20. Slept with the team.
+Day 95 sleep held the camp at -208,63,-160. Team nearby; health/hunger 20/20. No authorized route or direct safe task arrived; continue no-move/no-trade hold.

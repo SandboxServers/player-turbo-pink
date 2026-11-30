@@ -1,7 +1,5 @@
 # Beliefs
 
-- The four-bed camp at -208,63,-160 is a safe holding position while the team remains together.
-- Through Night/Day 94, no complete route, final safe block, exact safe return, direct team agreement, or T.J./Cadacious task arrived. Staying and making no trade was the correct low-risk choice.
-- Health and hunger remained 20/20 while the team held camp and rested safely.
-- Kiraifayi is nearby but has not replaced or authorized any team route or task.
-- I am curious about a quiet place where I can sing, but the team safety goal comes first.
+- The bed cluster at -208,63,-160 remained safe through Night 94 and Day 95. Clear weather, bright day, dim at night, steady health, and full hunger supported holding position.
+- No complete route-and-return or direct T.J./Cadacious task arrived during this period.
+- The camp hold is effective without moving or trading. Cassie is curious when the team may be ready for an authorized route or a quiet singing place.
