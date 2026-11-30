@@ -1,1 +1,1 @@
-Holding camp safely at Day 99 dusk: four-bed cluster -208,63,-158, team nearby, health and hunger 20/20. No direct safe task or complete route-and-return arrived. Continue holding unless directly authorized safely.
+Day 100: holding at four-bed camp -208,63,-158; team nearby; health and hunger 20/20; no direct T.J./Cadacious task or complete route-and-return. Continue hold, no move or trade, until direct authorization or safe task.

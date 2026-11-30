@@ -4,4 +4,4 @@
 3. Follow T.J.'s field decisions and obey Cadacious's direct orders while preserving teammate safety.
 4. Once the team is secure and fed, find or build a quiet place where Cassie can sing.
 
-Day 100 added no authorization or safe task. Cassie held at the four-bed cluster rather than move or trade, and will keep holding while watching for a direct T.J./Cadacious task or complete agreed route and exact return.
+Day 100 added no authorization or safe task. Cassie held at the four-bed cluster rather than move or trade and will keep holding while watching for a direct T.J./Cadacious task or complete agreed route and exact return.
