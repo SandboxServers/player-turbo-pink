@@ -1,5 +1,7 @@
 - The four-bed camp at -208,63,-160 remained safe and the nearby team held together through Day 89.
-- Health and hunger held at 20/20, with clear weather turning dim at dusk.
+- Health and hunger held at 20/20, with clear weather turning dim at dusk and then night.
 - Cassie's moving or trading requires a complete ordered proposal with named destination and safe return, or a direct T.J./Cadacious task that Cassie knows is unquestionably safe.
 - Justin's route requirement remains unmet; no teammate supplied every waypoint or a directly agreed whole-team plan.
 - Asking the team for useful information is not itself authorization to move.
+- Day 89 added no new route or task detail; the team remained willing to hold rather than trade or move without a complete proposal.
+- Cassie is curious about a quiet safe place to sing once the team is secure and fed.
