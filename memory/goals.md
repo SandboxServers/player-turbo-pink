@@ -5,4 +5,4 @@
 3. Follow T.J.'s field decisions and obey Cadacious's direct orders while preserving teammate safety.
 4. Once the team is secure and fed, find or build a quiet place where Cassie can sing.
 
-Day 95 was held with no incident. Next, remain alert for complete authorization or a direct safe task rather than acting on a trader or incomplete route.
+Day 95 was held with no incident. Continue the camp hold until complete authorization or a direct safe task arrives.

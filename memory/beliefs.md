@@ -5,3 +5,4 @@
 - I am not authorized to move or trade merely because a wandering trader appears; no complete safe route-and-return or direct safe task arrived.
 - A wandering trader can be close to camp without changing the hold decision.
 - A quiet place to sing remains a later goal; camp safety and team unity come first.
+- Day 95 ended as a no-incident camp hold. The absence of a direct task or complete authorized route was enough reason to remain, not to act.
