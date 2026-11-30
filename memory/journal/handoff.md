@@ -1,1 +1,1 @@
-Held Day 92 at the camp. Health and hunger 20/20. Team together. No authorized move or trade.
+Held Night 93 at the -208,63,-160 four-bed camp with the team. No authorized move or trade; next action remains only complete route-and-return authorization or direct safe task.

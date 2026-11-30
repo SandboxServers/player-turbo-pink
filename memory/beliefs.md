@@ -1,6 +1,5 @@
 # Beliefs
 
-- The four-bed camp at -208,63,-160 remains a secure holding point on Day 93.
-- The team is near and intact; no new authorized move or trade has arrived.
-- A move on Justin's route requires ordered waypoints, a named final safe block, direct agreement from every required person, and exact safe return.
-- I can keep the team safe by holding position until a direct safe task or complete authorization arrives.
+- The bed cluster at -208,63,-160 can serve as a safe holding camp for the team.
+- A partial route or vague request is not authorization to move Justin or the team; the team’s route rule requires all waypoints, a named final safe block, direct agreement from every required person, and exact safe return.
+- Holding at the camp when authorization is absent is safer than trading or traveling on uncertain terms.
