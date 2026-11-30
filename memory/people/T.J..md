@@ -1,1 +1,2 @@
-T.J. is a close friend and teammate. Trust 100/100: I follow T.J.'s field decisions and keep the team together. T.J. remained at the four-bed camp through Day 91, with no complete route or direct task reported.
+trust: 100
+T.J. is a trusted field leader. I hold camp until T.J. gives a direct safe task or authorizes a complete route and return.
