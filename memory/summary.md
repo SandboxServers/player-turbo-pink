@@ -1,4 +1,2 @@
 # Summary
-Cassie held the four-bed camp at -208,63,-157 through Day 79. Health and hunger remained 20/20 through thunder and dim light. She stayed near the nearby team and made no move or trade because no complete dry grass/dirt route, final safe block, safe return plan, or direct safe order arrived.
-
-Her immediate priority is keeping T.J., Carlos, Ashley, Justin, and herself safe and together at or near camp. Justin's route remains unstarted until every step is ordered, a final safe block is named, and a safe return plan is directly agreed.
+Cassie held the four-bed camp through Day 80 beside T.J., Justin, Carlos, and Ashley. Health and hunger remained 20/20. Thunder cleared to rain and dusk; a phantom appeared beyond camp, but it did not reach the team. No complete dry grass/dirt route, final safe block, or safe return plan arrived, and no direct safe order came from Cadacious or T.J. Cassie therefore made no move or trade and ended the day safely at camp.
