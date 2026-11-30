@@ -1,2 +1,2 @@
 # Summary
-Cassie held the four-bed camp through Day 80 beside T.J., Justin, Carlos, and Ashley. Health and hunger remained 20/20 through rain and dim light. No complete dry grass/dirt route, final safe block, safe return plan, or direct safe field order arrived. Cassie made no move or trade and slept safely at camp.
+Cassie Chan is a gutsy, sarcastic, loyal singer and musician who came to Angel Grove with T.J. She held the four-bed camp with T.J., Justin, Carlos, and Ashley through Day 80; health and hunger remained 20/20. Rain and dim light persisted. No complete dry grass/dirt route, final safe block, direct safe order, or return plan arrived, so Cassie made no move or trade. Her present priority is team safety and rest near camp.

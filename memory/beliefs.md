@@ -1,7 +1,5 @@
 # Beliefs
-- The rain shelter at camp remained safe through Day 80.
-- Health and hunger remained 20/20 at camp.
-- A complete ordered route, final safe block, and safe return plan are still required before Cassie follows Justin's mountain plan.
-- T.J. and Cadacious are the direct authorities for field movement if they issue a safe order.
-- Cassie has not moved or traded without a direct need or complete plan.
-- The team can hold camp through rain and dim light when resting beside the beds.
+- The camp at -208,63,-157 held safely through Day 80; health and hunger remained 20/20.
+- No complete ordered dry grass/dirt route or safe return plan arrived, and no direct safe task was given.
+- Rain and dim light make movement less attractive until an explicit safe order or complete route exists.
+- Cassie's voice and nerve are enough for now; her closest obligations are to T.J., Carlos, Ashley, Justin, and the team's shared safety.
