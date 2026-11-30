@@ -1,1 +1,1 @@
-Day 112 ended with Cassie, T.J., Justin, Carlos, and Ashley near the bed cluster. Health and hunger 20/20, no move or trade, and no complete authorization or exact safe route-and-return. Hold at the camp until direct safe instructions arrive.
+Day 114 ended safely at the bed cluster near (-190,63,-159). Cassie, T.J., Justin, Carlos, and Ashley remain together; health and hunger 20/20. No move or trade; no complete direct task or exact agreed route-and-return arrived.
