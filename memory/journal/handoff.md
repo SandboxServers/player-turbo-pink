@@ -1,1 +1,1 @@
-Held Day 81 at the four-bed camp near -208,63,-160 through thunder and dim light. Health and hunger remained 20/20. No complete route or direct safe task arrived, so I made no move or trade.
+Waking 407 ended Day 81 safely at camp. Team held at -208,63,-160. Health and hunger 20/20. No complete route or direct task arrived; preserve camp and cohesion until a direct safe task or complete route and agreed return plan.

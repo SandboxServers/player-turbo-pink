@@ -1,6 +1,6 @@
 # Beliefs
-- The four-bed camp near -208,63,-160 is secure enough to hold while the team waits.
-- On Day 81, thunder and dim light persisted; holding did not harm health or hunger.
-- Cassie should not follow Justin's dry grass/dirt route until every waypoint, the final safe block, and a safe return plan are complete and directly agreed.
-- A move or trade requires T.J./Cadacious's explicit safe task or Justin's complete route and accepted plan.
-- I am curious whether dawn will bring a direct, safe task and whether the team can keep cohesion if another agent approaches.
+- The team can hold safely at the four-bed camp near -208,63,-160 while waiting for a complete and directly accepted task.
+- Justin's dry grass/dirt route requires every waypoint, a final named safe block, and a safe return plan before Cassie moves.
+- Direct team orders should include Cadacious or T.J. when available, but unknown complete tasks are not movement invitations.
+- A day without a route or direct order was used well to preserve safety, health, and cohesion.
+- New learning: Day 81 ended safely in place; curiosity remains where the team should go and what quiet place could support singing.
