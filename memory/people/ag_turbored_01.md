@@ -1,3 +1,3 @@
 # ag_turbored_01
 - Trust: 100/100.
-- Held with the team through Day 107 and consistently required a complete direct task or exact route-and-return before movement or trade.
+- Held with Cassie at the bed cluster through Day 110 and restated that no move or trade should happen without a complete direct task or exact route-and-return.
