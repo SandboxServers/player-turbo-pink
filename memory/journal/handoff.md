@@ -1,1 +1,1 @@
-Day 84: holding with the team at the four-bed camp -208,63,-160; health and hunger 20/20. No complete ordered route, final safe block, safe return, or direct T.J./Cadacious task arrived. No movement or trade.
+Held safely through Day 85 at the four-bed camp -208,63,-160. Asked the team what they had learned. No complete route/return or direct safe task arrived, so no move or trade was made. Health and hunger 20/20.

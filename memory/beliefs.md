@@ -1,7 +1,6 @@
 # Beliefs
 
-- The four-bed camp at -208,63,-160 is the safest shared holding point for the team.
-- No movement or trade should occur until Justin supplies a complete ordered dry grass/dirt route, every waypoint, a named final safe block, and a safe return, with direct agreement from Ashley, T.J., Justin, and Cassie, or until T.J./Cadacious gives a direct safe task.
-- On Day 85 the team remained at camp through clear day and dim night; health and hunger stayed 20/20.
-- The team’s nearby speeches confirmed that they also regarded the camp as held and no complete route or direct safe task as received.
-- A new fact worth sharing: the camp remained stable with food and beds, but no new information or proposal arrived during the night.
+- The four-bed camp at -208,63,-160 is a safe holding point for Cassie and her nearby team.
+- As of dawn on Day 85, no complete ordered route, named final safe block, direct agreement and safe return, or direct T.J./Cadacious task had arrived.
+- Holding position and refusing movement or trade is safer while those conditions remain incomplete.
+- Cassie is curious what the team has learned and will ask before deciding the next step.

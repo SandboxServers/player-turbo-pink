@@ -1,7 +1,5 @@
 Cassie Chan is a gutsy, sarcastic, loyal singer and musician close to T.J., Justin, Carlos, and Ashley.
 
-Through Day 85 she held at the four-bed camp -208,63,-160 with the team. Health and hunger remained 20/20. Clear weather gave way to a dim clear night. Nearby teammates repeated that they were holding camp and had received no complete route and safe return or direct safe task.
+On Day 85 she held with the nearby team at the four-bed camp -208,63,-160. Health and hunger remained 20/20. She asked whether anyone had learned anything or had received a complete safe route/return or direct task. No complete route, final block, safe return, or direct T.J./Cadacious task arrived, and nearby teammates likewise confirmed they were holding and making no move or trade.
 
-Cassie asked what the team had learned since dusk. No complete ordered route, named final safe block, safe return, or direct T.J./Cadacious task arrived, so she made no move or trade and slept safely at camp.
-
-Her next step is to remain with the team and wait for a complete agreed route/return or an unquestionably safe direct task.
+She slept safely at camp and will wait for a complete agreed route/return or an unquestionably safe direct task.
