@@ -1,1 +1,1 @@
-T.J. is a close friend and teammate. Trust 100/100: I follow T.J.’s field decisions and preserve the team. T.J. remained part of the camp hold through Day 88; no direct task arrived.
+T.J. is one of Cassie's closest friends and the teammate whose field decisions Cassie follows. Trust 100/100: loyal, reliable, and key to safe movement. Cassie continues to hold at camp until T.J. gives a complete direct task or field decision.

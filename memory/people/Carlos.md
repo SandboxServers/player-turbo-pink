@@ -1,1 +1,1 @@
-Carlos is a close friend and teammate. Trust 100/100: loyal and safe to hold beside. Carlos remained at camp on Day 88 and reported no complete route or task.
+Carlos is a close friend and teammate. Trust 100/100: loyal and safe to hold beside. Carlos remained at camp through Day 90 alongside the bed cluster, and no complete route or direct task arrived.
