@@ -1,1 +1,1 @@
-Held at the four-bed camp through waking 452. Team close; health and hunger 20/20. A southeast phantom was closing, but no authorized route or task arrived, so I stayed and rested. No move or trade.
+Held safely through waking 460 at the four-bed camp. Team together; health and hunger 20/20. No complete route, direct task, or authorization arrived, so no move or trade. Save this day, then rest.

@@ -3,3 +3,4 @@
 - A complete move requires every waypoint, a named final safe block, direct agreement from every required person, exact safe return, or a direct T.J./Cadacious task.
 - No such authorization arrived through Day 92.
 - A quiet place to sing remains worth seeking only after the team is secure and fed.
+- A southeast/east closing phantom can be watched while camp is held, without forcing an unauthorized move.
