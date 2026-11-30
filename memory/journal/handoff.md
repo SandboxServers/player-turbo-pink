@@ -1,1 +1,1 @@
-Held bed cluster at -190,63,-159 through Day 111. Health and hunger 20/20. Team near. No direct authorization or complete route-and-return; no move or trade.
+Day 111 hold: Cassie remained at -189,63,-159 beside the bed cluster. Health/hunger 20/20. Nearby teammates and the cluster remained calm in rain and dim light. No complete authorization, exact route-and-return, or direct safe task arrived. No move or trade. Rest intent finished without a danger or address.
