@@ -1,3 +1,3 @@
 # Summary
 
-Cassie Chan held safely through Day 112 at the bed cluster near (-190,63,-159) with the team. Health and hunger remained 20/20. The camp stayed quiet through clear night, with no damage, proposal, or direct safe task. She made no move or trade because no complete authorization or exact route-and-return arrived. The hold remains intact for the next waking: stay together, keep fed, and wait for complete team-agreed instructions before acting.
+Cassie Chan held safely through Day 113 at the bed cluster near (-190,63,-159) with T.J., Justin, Carlos, and Ashley. Health and hunger remained 20/20, and the day stayed clear. She made no move or trade because no complete direct task or exact team-agreed route-and-return arrived. A wandering trader appeared near camp at night, but that did not change the hold. She should remain at the cluster and wait for an authorized task or complete agreed route and return.
