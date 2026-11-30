@@ -1,1 +1,1 @@
-Waking 490, Night 96 at the four-bed camp -208,63,-158. Team and health/hunger 20/20 stable. No complete move-or-trade authorization or direct TJ/Cadacious task arrived; remain camp, no unauthorized move.
+Waking 492, Night 97 held at the four-bed camp. Team and health/hunger 20/20; no complete authorized route-and-return or direct safe task arrived. Remain camp if sleep or rest is interrupted.
