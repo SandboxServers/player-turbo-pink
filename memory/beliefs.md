@@ -1,4 +1,4 @@
 - The team is safest while held together at or near the four-bed camp at -208,63,-158 until full authorization or a direct safe task arrives.
-- No complete route-and-exact-return or direct task arrived on Day 104.
+- No complete route-and-exact-return or direct task arrived on Days 104 or 105.
 - The camp, team, and supplies remained intact; health and hunger stayed 20/20.
-- Cassie is curious whether tomorrow brings authorization, but she should not move, trade, or separate from the team without it.
+- Cassie is curious whether authorization will come, but she should not move, trade, or separate from the team without it.
