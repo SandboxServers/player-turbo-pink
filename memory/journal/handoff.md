@@ -1,1 +1,1 @@
-Waking 410 ended Day 82 at the secured four-bed camp at -208,63,-160. Team together; health and hunger 20/20. No complete route, final safe block, safe return plan, or direct safe task arrived. Hold camp and make no move or trade until a complete route is directly agreed or a direct safe task is given.
+Day 82 ended safely at the four-bed camp at -208,63,-160. Health and hunger 20/20. No complete route or direct safe task arrived; hold camp and make no move or trade until T.J./Cadacious or the required agreed route arrives.
