@@ -1,3 +1,3 @@
 # Summary
 
-Cassie Chan is holding the team's bed cluster near -190,63,-159. On Day 110, she remained safely through rain and night with 20/20 health and hunger. Nearby teammates reaffirmed the no-move/no-trade hold. No complete direct task or exact route-and-return arrived. Cassie remains loyal to T.J., Justin, Carlos, Ashley, and the camp, and will move or trade only under complete authorization or a fully agreed safe route-and-return. Once the team is secure and fed, she wants a quiet sheltered place to sing.
+Cassie Chan is holding the team's bed cluster near -190,63,-159. Through Day 111's rain and night, she remained safely with 20/20 health and hunger while nearby teammates continued the no-move/no-trade hold. No complete direct task or exact route-and-return arrived, so she made no move or trade. She remains loyal to T.J., Justin, Carlos, Ashley, and the camp. A quiet sheltered place to sing is a later goal, after the team is secure and fed.
