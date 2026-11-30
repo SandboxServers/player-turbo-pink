@@ -1,5 +1,6 @@
 # Beliefs
-- The camp bed cluster near -208,63,-161 is currently a safe, cohesive hold position.
-- I should not follow Justin's dry grass/dirt route unless every waypoint, the final safe block, and the safe return plan are directly agreed.
-- I do not need to trade or move while no complete route or direct safe task exists.
-- Thunder and dim light are the current weather and light conditions.
+- The four-bed camp near -208,63,-160 is secure enough to hold while the team waits.
+- On Day 81, thunder and dim light persisted; holding did not harm health or hunger.
+- Cassie should not follow Justin's dry grass/dirt route until every waypoint, the final safe block, and a safe return plan are complete and directly agreed.
+- A move or trade requires T.J./Cadacious's explicit safe task or Justin's complete route and accepted plan.
+- I am curious whether dawn will bring a direct, safe task and whether the team can keep cohesion if another agent approaches.

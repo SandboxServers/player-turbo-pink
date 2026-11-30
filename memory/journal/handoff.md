@@ -1,1 +1,1 @@
-Held Day 81 at camp -208,63,-161 with 20/20 health and hunger. Thunder and dim light; no complete route or direct safe task. Stay put; do not move or trade until T.J./Cadacious gives an explicit safe task or Justin gives a complete route, final safe block, and return plan.
+Held Day 81 at the four-bed camp near -208,63,-160 through thunder and dim light. Health and hunger remained 20/20. No complete route or direct safe task arrived, so I made no move or trade.
