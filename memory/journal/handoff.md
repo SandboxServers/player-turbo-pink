@@ -1,1 +1,1 @@
-Held safely through Day 106 with the team at the four-bed camp near -208,63,-158. Bright day became dim night; no complete route-and-exact-return or direct authorized task arrived. Health and hunger remained 20/20.
+Held at the four-bed camp through Day 106. Team together; health and hunger 20/20. No complete route-and-return or direct safe task arrived. Rested safely.
