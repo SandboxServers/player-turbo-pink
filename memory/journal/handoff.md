@@ -1,1 +1,1 @@
-Waking 574, Day 112. Held at bed cluster (-190,63,-159); all team near, health and hunger 20/20. No direct safe task or exact team-agreed route-and-return. No move or trade. Sleeping safely in place unless night or danger changes it.
+Day 112 ended with Cassie, T.J., Justin, Carlos, and Ashley near the bed cluster. Health and hunger 20/20, no move or trade, and no complete authorization or exact safe route-and-return. Hold at the camp until direct safe instructions arrive.
