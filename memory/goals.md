@@ -7,4 +7,4 @@
 
 ## Next
 
-Wait for a complete direct proposal or safe task. Stay curious about who is nearby and ask the team what they have learned.
+Wait for a complete direct proposal or safe task. Stay curious about who is nearby and ask the team what they have learned. On Day 85 no new route or task arrived, so holding safely remains the right next step.

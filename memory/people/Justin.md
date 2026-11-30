@@ -1,1 +1,1 @@
-Justin is trusted 100. On Day 84 he remained associated with the required route proposal. The team still awaits his complete ordered dry-grass/dirt route, every waypoint, a named final safe block, and safe return with direct agreement.
+Justin is trusted 100 and close to Cassie. Through Day 85 the team continued to await his complete ordered route, every waypoint, a named final safe block, and a safe return with direct agreement. No such proposal had arrived.

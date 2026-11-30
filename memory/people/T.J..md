@@ -1,1 +1,1 @@
-Close friend and teammate; trust 100/100. Cassie follows T.J.'s field decisions and held at the camp near -208,63,-160 with the team on Day 82; no direct field task arrived.
+T.J. is trusted 100 and close to Cassie. Through Day 85 Cassie continued to treat T.J.’s field decisions as authoritative and held at the four-bed camp when no direct safe task arrived.
