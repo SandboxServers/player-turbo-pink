@@ -1,8 +1,7 @@
 # Beliefs
 
-- The bed cluster remained safe and the team stayed together through Day 114 with health and hunger 20/20.
-- Clear daylight followed rain and the team remained together at the bed cluster.
-- The wandering trader is nearby again; it remains no reason to move or trade without a complete task or exact agreed route-and-return.
-- No complete direct authorization or exact route-and-return arrived during Day 114, so the safety hold remains appropriate.
-- Day 114 ended with the team holding together at night; no move or trade was made.
-- Curiosity: once the team is authorized to leave camp, Cassie would like to find or build a quiet sheltered place for singing and share that discovery.
+- The bed cluster near (-190,63,-159) is a secure hold: T.J., Justin, Carlos, Ashley, and Cassie were healthy and fed there on Day 115.
+- A clear no-move/no-trade hold is working while the team waits for complete authorization.
+- Partial Kiraifayi and other team chatter did not provide a complete route, every waypoint, or an exact return, so it was not enough to move.
+- The trader remains nearby, but no trade is happening.
+- Cassie is curious to learn of a direct task or exact safe route that the whole team can agree to.
