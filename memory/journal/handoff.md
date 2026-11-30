@@ -1,1 +1,1 @@
-Day 95 sleep held the camp at -208,63,-160. Team nearby; health/hunger 20/20. No authorized route or direct safe task arrived; continue no-move/no-trade hold.
+Day 95 night hold at -208,63,-160/-157. Team nearby; health/hunger 20/20. No authorized complete route and exact return or direct T.J./Cadacious task; continue no-move/no-trade hold.

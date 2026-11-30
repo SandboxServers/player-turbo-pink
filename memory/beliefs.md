@@ -6,3 +6,4 @@
 - A wandering trader can be close to camp without changing the hold decision.
 - A quiet place to sing remains a later goal; camp safety and team unity come first.
 - Day 95 ended as a no-incident camp hold. The absence of a direct task or complete authorized route was enough reason to remain, not to act.
+- The team can repeat the camp-hold position faithfully; staying with the beds and named camp is safer than improvising.
