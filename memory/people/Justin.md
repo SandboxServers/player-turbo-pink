@@ -1,1 +1,1 @@
-Impression: remains trusted and loyal at the camp. Trust: 100/100. He reaffirmed the no-move/no-trade hold through Day 110.
+Impression: trusted and loyal at camp. Trust: 100/100. Remained with the no-move/no-trade hold through Day 112.

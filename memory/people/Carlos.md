@@ -1,1 +1,1 @@
-Impression: remains trusted and steady beside the team. Trust: 100/100. Carlos remained in the camp hold through Day 110.
+Impression: trusted and steady beside the team. Trust: 100/100. Remained at the bed cluster through Day 112.
