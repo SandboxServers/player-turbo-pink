@@ -1,5 +1,6 @@
 # Beliefs
 
-- A vague request to pick new beds or come closer is not complete authorization. The team stays at the held camp until T.J./Cadacious provides a direct safe task or Justin supplies an exact route and return with direct agreement from everyone required.
-- Health and hunger can remain 20/20 while holding the camp safely.
-- Cassie is curious what changed by the next day and will ask teammates what they learned while preserving the camp.
+- The team can be held safely at or near the bed cluster while no move or trade is authorized.
+- A vague request or the phrase “come here” is not a complete task or a safe Justin route; it lacks ordered waypoints, a final safe block, direct agreement, and exact return.
+- Kiraifayi’s earlier bed request did not satisfy Cassie’s authorization rules.
+- Cassie’s newer thing to learn: whether the camp shift from the remembered coordinates -208,63,-158 to the observed bed cluster has changed its exact location or only the local snapshot, and whether T.J. or Cadacious will give the first clear task.

@@ -1,1 +1,1 @@
-Day 107 ended safely. Cassie held the camp with the team; health and hunger 20/20. No complete task or exact route-and-return arrived, so remain at the camp and make no move or trade until clear authorization.
+Day 107 held safely at the bed cluster with the team. Health and hunger 20/20. No complete direct task or exact route-and-return has arrived; do not move or trade unless T.J./Cadacious authorizes or Justin's fully agreed exact route-and-return is given.

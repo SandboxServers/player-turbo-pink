@@ -1,3 +1,3 @@
 # Summary
 
-Cassie Chan is holding the four-bed camp near -208,63,-158 with T.J., Justin, Carlos and Ashley. Through Day 107 she kept the group safe and made no move or trade without complete authorization. Health and hunger remained 20/20. She is waiting for T.J./Cadacious to provide a direct safe task or for every required waypoint, final safe block, direct agreement, and exact return to be established.
+Cassie Chan is holding the team’s bed cluster with T.J., Justin, Carlos, and Ashley. Through Day 107 she remained safe, health and hunger stayed 20/20, and she made no move or trade without complete authorization. Kiraifayi’s repeated “come here” and bed requests did not provide ordered waypoints, a final safe block, exact return, or direct agreement from everyone required. She ended the day under that hold and is waiting for T.J./Cadacious or a complete Justin route proposal.
