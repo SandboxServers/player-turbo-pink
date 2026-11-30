@@ -1,1 +1,1 @@
-Day 89 ended safely at the four-bed camp at -208,63,-160. Cassie, T.J., Carlos, Justin, Ashley, and nearby Kiraifayi remained; health and hunger were 20/20. No complete route, named final safe block, exact safe return, or direct authorized task arrived. Cassie stayed and made no move or trade.
+Day 90 ended safely at the four-bed camp at -208,63,-160. Health and hunger 20/20; no complete route, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Hold remains in force; make no move or trade without those conditions.

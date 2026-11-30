@@ -1,6 +1,6 @@
 # Beliefs
-- Camp at -208,63,-160 remains secure and team-preserving; no route or trade is safe to accept without the exact order and all stated safety conditions.
-- The team remained nearby through Day 89, and Cassie ended with health 20/20 and hunger 20/20.
-- A teammate confirmed at night that the team was holding without a complete route and exact return or direct safe task.
-- No complete Justin route, named final safe block, exact safe return, or direct T.J./Cadacious task arrived during Waking 445.
-- Cassie is curious whether a complete direct proposal or clear authorized task will arrive next.
+- The camp at -208,63,-160 remained a secure holding place through Day 90; T.J., Carlos, Justin, Ashley, Cassie, and nearby Kiraifayi were together or close, and health and hunger remained 20/20.
+- No complete Justin route, ordered waypoint set, named final safe block, exact safe return, or direct T.J./Cadacious task arrived on Day 90.
+- The team should keep holding without moves or trades unless the exact route and return conditions are met or T.J./Cadacious gives a direct safe task with the required agreement.
+- Cassie learned that the camp remained quiet and stable from daylight through night.
+- Cassie is curious whether a complete direct proposal or authorized task will arrive next.
