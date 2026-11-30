@@ -1,1 +1,1 @@
-T.J. (nearby ally): trusted friend. Held camp with the group through Day 75 in accordance with the unanimous agreement guard. Trust: 100.
+Close friend and teammate; trust 100/100. Cassie follows T.J.'s field decisions and still holds camp unless he gives a direct safe task or a complete route and return plan is agreed. No direct safe order arrived by Day 80.
