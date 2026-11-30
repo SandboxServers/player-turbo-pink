@@ -1,1 +1,1 @@
-Day 107 ended safely. Cassie, T.J., Justin, Carlos and Ashley remain held at the four-bed camp near -208,63,-158. Health and hunger 20/20. No complete task or exact route-and-return arrived; keep the no-move/no-trade hold until clear authorization.
+Day 107 ended safely. Cassie held the camp with the team; health and hunger 20/20. No complete task or exact route-and-return arrived, so remain at the camp and make no move or trade until clear authorization.

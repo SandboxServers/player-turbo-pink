@@ -1,3 +1,3 @@
 # Summary
 
-Cassie Chan held the four-bed camp through Day 107 with T.J., Justin, Carlos, and Ashley, remaining near -208,63,-158. Waking 544 began safely: bright daylight, team nearby, health and hunger 20/20, and no combat or damage. Kiraifayi called for Cassie to come and pick new beds, but gave no complete route, final safe block, exact return, or direct agreement from all required teammates. Cassie declined the move and preserved the camp. She slept after dusk without incident.
+Cassie Chan is holding the four-bed camp near -208,63,-158 with T.J., Justin, Carlos and Ashley. Through Day 107 she kept the group safe and made no move or trade in response to incomplete route and bed requests. Health and hunger remained 20/20. She is waiting for complete authorization or a direct safe task while preserving the camp.

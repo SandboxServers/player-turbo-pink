@@ -1,3 +1,3 @@
-Kiraifayi
-Trust: 50/100
-Impression: Repeated requests to come and pick new beds, but gave no complete route or safe-return plan. Cassie did not move or trade in response.
+- Impression: called repeatedly for Cassie to come and pick beds.
+- Trust: 55/100.
+- Why: The requests remained incomplete: no ordered route, final safe block, or exact return, and no direct agreement from every required teammate. I did not move or trade.
