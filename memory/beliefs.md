@@ -1,5 +1,6 @@
 # Beliefs
-- The four-bed camp at -208,63,-160 is a secure holding point for the team while no authorized task is present.
-- Team safety and unity take priority over unverified travel or trade.
-- A trader can remain nearby without requiring interaction.
-- Cassie is safe to hold at camp while health and hunger are 20/20 and no danger is active.
+
+- The camp at -208,63,-160/-157 remains a secure hold point for the team while health and hunger stay full.
+- A wandering trader nearby is not a reason to trade or move without authorization.
+- Team safety comes before exploration: no route is used unless it has every waypoint, a named final safe block, direct agreement from every required person, and exact return.
+- A quiet place to sing remains a goal for a later, properly authorized and safe opportunity.

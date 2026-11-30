@@ -1,1 +1,1 @@
-Day 95 night hold at -208,63,-160/-157. Team nearby; health/hunger 20/20. No authorized complete route and exact return or direct T.J./Cadacious task; continue no-move/no-trade hold. A wandering trader is nearby but not traded with.
+Day 95 hold: at -208,63,-157 with team nearby and health/hunger 20/20. No move/trade authorization arrived; no intent remains. New waking should hold camp until a direct safe task or complete route-and-return arrives.
