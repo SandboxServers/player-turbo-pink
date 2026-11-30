@@ -1,4 +1,5 @@
 - The team is safest while held together at or near the four-bed camp at -208,63,-158 until full authorization or a direct safe task arrives.
-- No complete route-and-exact-return or direct task arrived on Days 104 or 105.
-- The camp, team, and supplies remained intact; health and hunger stayed 20/20.
-- Cassie is curious whether authorization will come, but she should not move, trade, or separate from the team without it.
+- No complete route-and-exact-return or direct T.J./Cadacious task arrived on Day 105.
+- On Day 105, camp and team remained together and health and hunger stayed 20/20.
+- Cassie is curious whether authorization will come, but must not move, trade, or separate from the team without it.
+- Kiraifayi has been excluded by at least one teammate and should not change the team's holding decision.
