@@ -1,7 +1,8 @@
 # Beliefs
 
 - The four-bed camp at -208,63,-160 remained a secure holding place through Day 84.
-- Cassie’s health and hunger stayed 20/20; thunder did not force a move.
-- A movement or trade still requires a complete ordered route over safe ground, every waypoint, a named final safe block, a safe return plan, and direct agreement from the required people—or a direct safe task from T.J. or Cadacious.
+- Cassie’s health and hunger stayed 20/20; dim thunder and night did not force a move.
+- Movement or trade still requires an exact ordered route over dry grass/dirt, every waypoint, a named final safe block, a safe return, and direct agreement from Ashley, T.J., Justin, and Cassie—or a direct safe task from T.J. or Cadacious.
 - No such route, agreement, or direct task arrived on Day 84.
-- The camp is glass-surrounded, open to the sky, and has beds, a chest, furnace, crafting table, tools, and nearby team members.
+- The team remained nearby beside the beds, chest, furnace, crafting table, tools, and glass-surrounded camp.
+- New: daylight or a complete direct proposal is worth waking for; holding remains the safe default.
