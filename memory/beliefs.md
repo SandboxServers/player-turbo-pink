@@ -1,1 +1,4 @@
-The camp at -208,63,-158 remains usable and secure for holding. On waking 527 of Day 104, health and hunger were 20/20, the team was nearby, and no complete route-and-exact-return or direct T.J./Cadacious task had arrived. The dim night brought no new danger or authorization. I remain curious about whether a direct safe task or complete route will come; that is something to tell the team.
+- The team is safest while held together at or near the four-bed camp at -208,63,-158 until full authorization or a direct safe task arrives.
+- No complete route-and-exact-return or direct task arrived on Day 104.
+- The camp, team, and supplies remained intact; health and hunger stayed 20/20.
+- Cassie is curious whether tomorrow brings authorization, but she should not move, trade, or separate from the team without it.
