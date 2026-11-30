@@ -4,3 +4,4 @@
 - A Justin route requires every waypoint to be ordered, a final safe block to be named, every required person to directly agree to the exact proposal, and safe return to be satisfied.
 - We make no move or trade unless a complete direct proposal or an unquestionably safe task comes from T.J. or Cadacious.
 - On Day 87, no team member reported a complete route, final safe block, safe return, or direct T.J./Cadacious task.
+- The camp remains safe and the team stays together at full health and hunger while holding.
