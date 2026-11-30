@@ -1,1 +1,1 @@
-Trust: unknown. Teammate. Justin requested and gave no complete ordered dry grass/dirt route by Day 83; Cassie requires every waypoint, a final safe block, and a safe return to be directly agreed by the required people before movement or trade.
+Justin is trusted 100. He is being asked to provide a complete ordered dry-grass/dirt route, final safe block, and safe return before movement.

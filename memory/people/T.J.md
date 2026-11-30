@@ -1,1 +1,1 @@
-Team friend and field leader; trust 100/100. Held or accounted near the camp through Night 76.
+T.J. is trusted 100. Field leader; follow his decisions for team safety.

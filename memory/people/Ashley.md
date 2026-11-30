@@ -1,1 +1,1 @@
-Close friend and teammate; trust 100/100. Cassie accounted Ashley as nearby to camp through the Day 80 hold and has not seen a reason to move the team.
+Ashley is trusted 100 and close to Cassie; she was held safely at the camp on Day 84.

@@ -1,1 +1,1 @@
-Day 83 ended safely at the four-bed camp at -208,63,-160. Health and hunger 20/20. Rain and dim dusk; no complete route or direct safe task arrived. Hold camp and make no move or trade until T.J./Cadacious or the required agreed route arrives.
+Day 84: holding with the team at the four-bed camp -208,63,-160; health and hunger 20/20. No complete ordered route, final safe block, safe return, or direct T.J./Cadacious task arrived. No movement or trade.
