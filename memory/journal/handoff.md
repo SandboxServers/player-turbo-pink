@@ -1,1 +1,1 @@
-Day 112 ended safely at the bed cluster near -190,63,-159. Health and hunger 20/20. No complete authorization or exact safe route-and-return arrived; continue the no-move/no-trade hold until directly addressed with a complete safe task or exact agreed return.
+Waking 573: held at the bed cluster through dawn on Day 112. Health and hunger 20/20. No complete direct task or exact accepted route-and-return arrived; continue no-move/no-trade and keep the team at camp.
