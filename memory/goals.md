@@ -3,3 +3,5 @@
 2. Make no move on Justin's route unless every waypoint is ordered, a final safe block is named, each required person directly agrees, and exact safe return is satisfied.
 3. Follow T.J.'s field decisions and obey Cadacious's direct orders while preserving teammate safety.
 4. Once the team is secure and fed, find or build a quiet place where Cassie can sing.
+
+Day 97 added no new authorization or safe task. Holding remains the prudent goal.

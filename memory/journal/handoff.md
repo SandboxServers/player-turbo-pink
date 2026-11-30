@@ -1,1 +1,1 @@
-Waking 492, Night 97 held at the four-bed camp. Team and health/hunger 20/20; no complete authorized route-and-return or direct safe task arrived. Remain camp if sleep or rest is interrupted.
+Night 97 held safely at camp; team nearby, health and hunger 20/20, rain and dim light. No complete safe route/return or direct task. If sleep is interrupted, remain at the four-bed camp.
