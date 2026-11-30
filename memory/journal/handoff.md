@@ -1,1 +1,1 @@
-Camp held at -208,63,-161 through Day 80. Health/hunger 20/20. Rain and dim light; stay sheltered. No complete route or direct task arrived. Make no move or trade unless T.J. or Cadacious gives a direct safe order, or Justin supplies a complete ordered dry grass/dirt route, final safe block, and safe return plan.
+Day 80 held safely at camp -208,63,-161. Health/hunger 20/20. Thunder and dim light. No complete route or direct safe task. Do not move or trade until T.J./Cadacious gives a direct safe order or Justin supplies the full dry route, final safe block, and return plan.
