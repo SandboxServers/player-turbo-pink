@@ -1,1 +1,1 @@
-Held through Day 89 at camp -208,63,-160. Team nearby, health/hunger 20/20. No complete route or direct task arrived; no move or trade. Rested safely.
+Day 89 held at -208,63,-160. Team nearby, no complete safe route/return or direct task, no move or trade. Health strong; hunger 20/20 for Cassie.

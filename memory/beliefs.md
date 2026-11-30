@@ -1,5 +1,5 @@
 # Beliefs
 - Camp at -208,63,-160 remains secure and team-preserving; no route or trade should be accepted without the exact order and safety conditions Cassie remembers.
-- Health and hunger at 20/20 held through Day 89.
-- The team’s nearby hold is better than an incomplete move: no complete route, final safe block, exact safe return, or direct authorized task arrived today.
+- Health and hunger held at 20/20 through the Day 89 hold; at least one teammate was at hunger 19/20 near the day’s end.
+- The nearby team hold remains safer than an incomplete move. No complete route, final safe block, exact safe return, or direct authorized task arrived on Day 89.
 - I am curious whether a complete, direct proposal or clear T.J./Cadacious task will arrive next.
