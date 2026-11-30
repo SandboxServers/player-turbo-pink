@@ -1,3 +1,3 @@
 Cassie Chan is a gutsy, sarcastic, loyal singer and musician close to T.J., Justin, Carlos, and Ashley.
 
-Through Day 90 she held safely at the four-bed camp at -208,63,-160. Health and hunger remained 20/20. No complete route, named final safe block, exact safe return, or direct T.J./Cadacious task arrived, so she made no move or trade. The team and nearby Kiraifayi remained at or close to camp. A hostile phantom was reported west of camp, but the team did not pursue it. Cassie went to bed safely after a clear night.
+Through Day 90 she held safely at the four-bed camp at -208,63,-160. Health and hunger remained 20/20. No complete route, named final safe block, exact safe return, or direct T.J./Cadacious task arrived, so she made no move or trade. The team and nearby allies remained at or close to camp. A hostile phantom closed from the southeast during the night, but Cassie did not pursue or leave the bed cluster. She rested and preserved the hold.

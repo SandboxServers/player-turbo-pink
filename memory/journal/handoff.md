@@ -1,1 +1,1 @@
-Day 90 ended safely at the four-bed camp at -208,63,-160. Health and hunger 20/20; no complete route, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Hold remains in force; make no move or trade without those conditions.
+Held at the four-bed camp through waking 452. Team close; health and hunger 20/20. A southeast phantom was closing, but no authorized route or task arrived, so I stayed and rested. No move or trade.
