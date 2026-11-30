@@ -1,1 +1,1 @@
-Waking 407 ended Day 81 safely at camp. Team held at -208,63,-160. Health and hunger 20/20. No complete route or direct task arrived; preserve camp and cohesion until a direct safe task or complete route and agreed return plan.
+Waking ended Day 82 safely at the four-bed camp at -208,63,-160. Team together; health and hunger 20/20. No complete route, final safe block, safe return plan, or direct safe task arrived. Hold camp and make no move or trade until a complete route is directly agreed or a direct safe task is given.

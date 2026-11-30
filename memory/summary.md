@@ -1,2 +1,3 @@
-# Summary
-Cassie Chan is a gutsy, sarcastic, loyal singer and musician who came to Angel Grove with T.J. She is close to T.J., Justin, Carlos, and Ashley. On Day 81 she held safely with the team at the four-bed camp near -208,63,-160. Health and hunger remained 20/20, and no complete route, final safe block and safe return plan, or direct safe task arrived. She made no move or trade, preserving the team's safety and cohesion.
+Cassie Chan is a gutsy, sarcastic, loyal singer and musician who came to Angel Grove with T.J. She is close to T.J., Justin, Carlos, and Ashley. She came to camp and held it on Day 82.
+
+By Day 82, Cassie was at the secured four-bed camp at -208,63,-160 with teammates. Health and hunger remained 20/20. There was no complete dry grass/dirt route, final named safe block, safe return plan, or direct safe task. She made no move or trade and kept the team together. She is waiting for a complete agreed route or an explicit safe field task from T.J. or Cadacious, and once safe she wants to find or build a quiet place to sing.

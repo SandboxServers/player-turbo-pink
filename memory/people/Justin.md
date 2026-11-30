@@ -1,1 +1,1 @@
-Trust: unknown. Teammate. No complete dry grass/dirt route, final safe block, or safe return plan arrived during Day 80.
+Trust: unknown. Teammate. By Day 82, Justin had still not given Cassie a complete ordered dry grass/dirt route naming every waypoint, a final safe block, and a safe return. Cassie therefore remained at camp and made no move or trade.
