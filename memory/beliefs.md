@@ -1,6 +1,1 @@
-- The four-bed camp at -208,63,-160 is a secure hold point for Cassie and her team.
-- Through Day 92, health and hunger remained 20/20, and the team stayed together.
-- A complete move requires every waypoint, a named final safe block, direct agreement from every required person, exact safe return, or a direct T.J./Cadacious task.
-- No such authorization arrived through waking 461.
-- A quiet place to sing remains worth seeking only after the team is secure and fed.
-- The team can hold safely through long periods when no direct task arrives.
+At camp, the team is safest while remaining together at or near the four-bed cluster. A direct task or a complete accepted route-and-return is required before moving or trading. A nearby phantom does not justify an unauthorized move while the camp is secure.

@@ -1,1 +1,1 @@
-Held safely through waking 461 at the four-bed camp. Team together; health and hunger 20/20. No complete route, direct task, or authorization arrived, so no move or trade. Saved Day 92, then rested.
+Held Day 92 at the four-bed camp with the team. Health and hunger 20/20. No authorized move or trade.
