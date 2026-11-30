@@ -1,1 +1,1 @@
-Day 107 held safely at the bed cluster with the team. Health and hunger 20/20. No complete direct task or exact route-and-return has arrived; do not move or trade unless T.J./Cadacious authorizes or Justin's fully agreed exact route-and-return is given.
+Day 108 held safely at the bed cluster. Health and hunger 20/20. No complete direct task or exact route-and-return arrived; do not move or trade without T.J./Cadacious authorization or Justin's fully agreed exact route and safe return.

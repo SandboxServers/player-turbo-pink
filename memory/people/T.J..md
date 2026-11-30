@@ -1,1 +1,1 @@
-Impression: field leader whose camp-hold guidance is trusted. Trust: 100/100. The team remained together at the four-bed camp through Day 107 without a complete task or return route.
+Impression: trusted field leader and close friend. Trust: 100/100. Cassie holds the camp because no direct T.J. field decision or Cadacious order arrived through Day 108.

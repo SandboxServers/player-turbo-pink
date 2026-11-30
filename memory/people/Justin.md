@@ -1,1 +1,1 @@
-Impression: remains trusted and loyal at the camp. Trust: 100/100. No complete route or exact-return agreement arrived through Day 107.
+Impression: remains trusted and loyal at the camp. Trust: 100/100. No complete route or exact-return agreement arrived through Day 108.
