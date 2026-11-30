@@ -1,1 +1,1 @@
-Trust: 100/100. Ashley remained with the team and the camp hold through Day 106.
+Impression: remains trusted and loyal beside the team. Trust: 100/100. Ashley remained in the camp hold through Day 107.

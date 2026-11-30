@@ -1,3 +1,1 @@
-- Impression: steady and safety-first.
-- Trust: 100/100.
-- Why: Directly counted all five at the four beds.
+Impression: Cassie's close friend and field leader; her trust remains complete. Trust: 100/100. No conflicting field decision or direct task arrived on Day 107.
