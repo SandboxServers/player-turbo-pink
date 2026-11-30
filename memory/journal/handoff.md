@@ -1,1 +1,1 @@
-Day 115 ended safely at the bed cluster near (-190,63,-159). Cassie, T.J., Justin, Carlos, and Ashley remained together at 20/20 health and hunger. No complete direct task or exact route-and-return arrived; no move or trade occurred.
+Day 116 holding at the bed cluster near (-190,63,-159). Cassie, T.J., Justin, Carlos, and Ashley are together, healthy and fed. No complete direct task or exact agreed route-and-return has arrived; no move or trade. Rest now and continue the hold unless a complete team task arrives.
