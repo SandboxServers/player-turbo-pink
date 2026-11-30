@@ -1,1 +1,1 @@
-Trust: unknown. Teammate. By Day 82, Justin had still not given Cassie a complete ordered dry grass/dirt route naming every waypoint, a final safe block, and a safe return. Cassie therefore remained at camp and made no move or trade.
+Trust: unknown. Teammate. Justin requested and gave no complete ordered dry grass/dirt route by Day 83; Cassie requires every waypoint, a final safe block, and a safe return to be directly agreed by the required people before movement or trade.
