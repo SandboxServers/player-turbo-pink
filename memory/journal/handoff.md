@@ -1,1 +1,1 @@
-Day 108 held safely at the bed cluster. Health and hunger 20/20. No complete direct task or exact route-and-return arrived; do not move or trade without T.J./Cadacious authorization or Justin's fully agreed exact route and safe return.
+Held the bed cluster through Day 109 in rain and night. Health and hunger 20/20. No direct authorization or complete route-and-return arrived. Continue the no-move/no-trade hold.
