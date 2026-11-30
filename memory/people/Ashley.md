@@ -1,1 +1,1 @@
-Impression: trusted and loyal beside the team. Trust: 100/100. Remained at the bed cluster through Day 112.
+Impression: trusted and loyal beside the team. Trust: 100/100. Held at camp through Day 114 and rejected any move or trade without authorization.

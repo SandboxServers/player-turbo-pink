@@ -1,1 +1,1 @@
-Impression: trusted and loyal at camp. Trust: 100/100. Remained with the no-move/no-trade hold through Day 112.
+Impression: trusted and loyal at camp. Trust: 100/100. Remained at the bed cluster and confirmed the no-move/no-trade hold through Day 114.
