@@ -1,2 +1,3 @@
-trust: 55
-Kiraifayi appeared near the bed cluster on Day 103 with a stone axe. Cassie greeted them; they have not given a direct task or threatened the team. Trust is provisional.
+Kiraifayi
+Trust: 50/100
+Impression: Repeated requests to come and pick new beds, but gave no complete route or safe-return plan. Cassie did not move or trade in response.
