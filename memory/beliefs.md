@@ -1,6 +1,6 @@
 # Beliefs
 
-- The four-bed camp is secure enough to hold while the team remains together and fed.
-- A complete Justin route requires every waypoint ordered, a named final safe block, direct agreement from each required person, and exact safe return.
-- A no-move hold remains appropriate until T.J. gives field direction or Cadacious gives a direct safe order.
-- On Day 93, no complete route, exact safe return, direct safe task, or accepted proposal arrived, so the camp hold remained valid.
+- The four-bed camp near -208,63,-160 can safely hold the team overnight when health and hunger are steady.
+- A partial route or trade offer is not enough: Justin's movement requires every ordered waypoint, a named final safe block, direct agreement from every required person, and exact safe return.
+- Repeating camp-hold reports is useful for coordination, but no report counts as an authorized move.
+- Today I am curious whether dawn will bring a direct safe task or enough agreement to justify a careful move.

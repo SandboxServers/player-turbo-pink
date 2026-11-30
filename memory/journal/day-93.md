@@ -1,0 +1,1 @@
+Held Night 93 at the four-bed camp near -208,63,-160. The team remained together in the bed cluster, health and hunger held steady, weather stayed clear, and no complete route-and-return or direct T.J./Cadacious task arrived. Made no move or trade.
