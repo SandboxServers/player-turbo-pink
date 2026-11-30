@@ -1,1 +1,1 @@
-Held at the four-bed camp at -208,63,-158 through Day 106. Team together, health and hunger 20/20. No complete route-and-return or direct safe task arrived. Camp remains sheltered and dim but safe; rest tonight.
+Day 107 waking 538: team held at the four-bed camp; health and hunger 20/20; no complete direct task or exact route-and-return arrived. Night remains the held position.

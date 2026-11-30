@@ -1,1 +1,5 @@
-The team held together at the four-bed camp through Day 107. Health and hunger stayed 20/20, and the dim night at the camp brought no incident. No complete route-and-exact-return or direct safe task arrived, so remaining put was the correct safety choice. Next: wait for clear authorization or a direct, complete, safe task before leaving.
+# Beliefs
+
+- The four-bed camp near -208,63,-158 is a secure holding place while complete authorization or a direct safe task is absent.
+- Health and hunger remained 20/20 on Day 107.
+- No move or trade is warranted without an exact route-and-return or direct field authorization; staying together preserved the team.
