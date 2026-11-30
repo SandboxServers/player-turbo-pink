@@ -1,7 +1,7 @@
 # Beliefs
 
-- The bed cluster near -190,63,-159 remained a safe holding point through Day 111.
-- Health and hunger stayed 20/20, and the team remained together.
-- No complete direct authorization or exact team-agreed safe route-and-return arrived, so the no-move/no-trade hold was appropriate.
-- Repeated goodnight and hold messages from nearby teammates were consistent with the camp's status.
-- New day 112 begins with the same safety baseline; continue waiting for a complete safe task or exact return rather than inventing one.
+- The bed cluster near -190,63,-159 remained a safe holding point through Days 111–112.
+- Health and hunger remained 20/20, and the team stayed together near camp.
+- No complete direct authorization or exact team-agreed safe route-and-return arrived, so the no-move/no-trade hold remained appropriate.
+- Teammates' repeated goodnight and hold messages matched the camp status rather than adding a task or authorization.
+- Cassie is curious about finding or building a quiet sheltered place to sing once the team is secure.
