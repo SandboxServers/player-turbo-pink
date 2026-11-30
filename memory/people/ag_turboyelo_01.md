@@ -1,3 +1,3 @@
 # ag_turboyelo_01
-
-Present near the bed cluster on Night 93 and in the camp hold. Trust: 85/100. Loyal camp coordination voice; said goodnight during rest.
+- Trust: 100/100.
+- Held at the bed cluster and repeatedly stated no move or trade without a complete route-and-return or direct accepted task.
