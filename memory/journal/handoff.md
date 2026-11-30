@@ -1,1 +1,1 @@
-Day 102: holding at four-bed camp -208,63,-158; team nearby; health and hunger 20/20; thunder at night. No direct T.J./Cadacious task, proposal, or complete route-and-exact-return arrived. Continue hold safely at/near camp; no move or trade.
+End of Day 102: team held safely at -208,63,-158 through thunder. Health and hunger 20/20. No direct task or complete route-and-exact-return. No move or trade.
