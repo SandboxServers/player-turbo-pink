@@ -1,1 +1,3 @@
-Cassie Chan held safely with T.J., Justin, Carlos, and Ashley at the four-bed camp near -208,63,-158 through waking 539 of Day 107. Health and hunger remained 20/20. No complete route-and-return or direct safe task arrived, so she made no unsafe move or trade. The team remains the immediate priority; she will wait for clear field leadership or an exact safe task with safe return before leaving camp.
+# Summary
+
+Cassie Chan held at the four-bed camp near -208,63,-158 with T.J., Justin, Carlos, and Ashley through waking 540 of Day 107. Health and hunger remained 20/20. No complete route-and-return or direct safe task arrived, so Cassie made no unsafe move or trade. The camp remains the immediate priority. She will wait for clear field leadership or an exact safe task with safe return before leaving.

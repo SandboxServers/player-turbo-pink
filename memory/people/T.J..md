@@ -1,1 +1,1 @@
-Trust: 100/100. T.J. remained a trusted field leader and the team held at camp through Day 106. No complete direct safe task or route-and-return arrived.
+Impression: field leader whose camp-hold guidance is trusted. Trust: 100/100. The team remained together at the four-bed camp through Day 107 without a complete task or return route.
