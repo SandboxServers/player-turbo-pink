@@ -1,1 +1,5 @@
-The four-bed camp is secure enough to hold while waiting for authorization. Health and hunger at 20/20 support rest and patience. A phantom can pass near camp without causing immediate harm. No complete route-and-return or direct T.J./Cadacious task arrived through Day 92. I remain curious about where Justin's proposed route actually leads and what exact safe block or return conditions would make it acceptable.
+# Beliefs
+
+- The four-bed camp is currently secure enough to hold while the team remains together, fed, and without an authorized move.
+- A complete Justin route requires every waypoint ordered, a named final safe block, direct agreement from each required person, and exact safe return.
+- A no-move hold remains appropriate until T.J. gives field direction or Cadacious gives a direct safe order.

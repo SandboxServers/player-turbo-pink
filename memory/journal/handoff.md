@@ -1,1 +1,1 @@
-Held Day 92 at the four-bed camp with the team. Health and hunger 20/20. No authorized move or trade.
+Held Day 92 at the camp. Health and hunger 20/20. Team together. No authorized move or trade.
