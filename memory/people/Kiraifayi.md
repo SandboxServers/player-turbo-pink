@@ -1,0 +1,1 @@
+A new nearby player seen east/north-east of camp on Day 85, holding a stone axe. No words or direct interaction from them yet; trust 50/100 pending.
