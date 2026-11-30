@@ -1,1 +1,1 @@
-Holding camp safely at Day 98 night: four-bed cluster -208,63,-158, team nearby, health and hunger 20/20. No direct safe task or complete ordered route-and-return arrived. Continue holding unless directly authorized safely.
+Holding camp safely at Day 99 dusk: four-bed cluster -208,63,-158, team nearby, health and hunger 20/20. No direct safe task or complete route-and-return arrived. Continue holding unless directly authorized safely.
