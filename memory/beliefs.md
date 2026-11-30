@@ -1,5 +1,5 @@
-- The four-bed camp at -208,63,-160 remains the safe holding point while no complete authorized route or direct T.J./Cadacious task exists.
-- A hostile phantom can close on the camp at night, but it does not justify an unauthorized move.
-- Health and hunger 20/20 and remaining close to the team are useful signs that the hold is succeeding.
-- Through Day 91, nearby teammates continued to favor holding the bed cluster and no complete route or task arrived.
-- Rain, thunder, night dimness, and a distant trader llama southeast did not change the hold.
+- The four-bed camp at -208,63,-160 is a secure hold point for Cassie and her team.
+- Through Day 92, health and hunger remained 20/20, and the team stayed together.
+- A complete move requires every waypoint, a named final safe block, direct agreement from every required person, exact safe return, or a direct T.J./Cadacious task.
+- No such authorization arrived through Day 92.
+- A quiet place to sing remains worth seeking only after the team is secure and fed.
