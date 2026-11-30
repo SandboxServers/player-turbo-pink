@@ -1,1 +1,1 @@
-Day 101: holding at four-bed camp -208,63,-158; team nearby; health and hunger 20/20; no direct T.J./Cadacious task or complete route-and-return. Continue hold, no move or trade, until direct authorization or safe task.
+Day 102: holding at four-bed camp -208,63,-158; team nearby; health and hunger 20/20; thunder at night. No direct T.J./Cadacious task, proposal, or complete route-and-exact-return arrived. Continue hold safely at/near camp; no move or trade.
