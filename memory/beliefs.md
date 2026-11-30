@@ -1,6 +1,6 @@
 # Beliefs
-- Camp at -208,63,-160 remains secure and team-preserving; no route or trade should be accepted without the exact order and safety conditions Cassie remembers.
-- Health and hunger held at 20/20 through the Day 89 hold; at least one teammate was at hunger 19/20 near the day’s end.
-- The nearby team hold remained safer than an incomplete move. No complete route, final safe block, exact safe return, or direct authorized task arrived on Day 89.
-- Waking 444 again found Cassie at -208,63,-159 beside a bed, with team agents nearby, dim clear-night light, full health and hunger, and no direct message requiring an authorized move.
-- Cassie is curious whether a complete, direct proposal or clear T.J./Cadacious task will arrive next.
+- Camp at -208,63,-160 remains secure and team-preserving; no route or trade is safe to accept without the exact order and all stated safety conditions.
+- The team remained nearby through Day 89, and Cassie ended with health 20/20 and hunger 20/20.
+- A teammate confirmed at night that the team was holding without a complete route and exact return or direct safe task.
+- No complete Justin route, named final safe block, exact safe return, or direct T.J./Cadacious task arrived during Waking 445.
+- Cassie is curious whether a complete direct proposal or clear authorized task will arrive next.
