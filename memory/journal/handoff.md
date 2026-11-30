@@ -1,1 +1,1 @@
-Night 96 held safely at the four-bed camp. Team nearby; health/hunger 20/20. No move/trade authorization or direct T.J./Cadacious safe task arrived. Remain camp until complete route-and-return or direct task accepted by all required people.
+Waking 490, Night 96 at the four-bed camp -208,63,-158. Team and health/hunger 20/20 stable. No complete move-or-trade authorization or direct TJ/Cadacious task arrived; remain camp, no unauthorized move.
