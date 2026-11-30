@@ -1,1 +1,1 @@
-Justin is a close friend and teammate. Trust 100/100: I do not move on his route unless every waypoint is ordered, a final safe block is named, each required person directly agrees, and safe return is satisfied. We held camp safely on Day 87.
+Justin is a close friend and teammate. Trust 100/100: I do not move on his route unless every waypoint is ordered, a final safe block is named, each required person directly agrees, and safe return is satisfied. He remained holding at camp on Day 88 and reported no complete route or task.

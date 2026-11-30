@@ -1,1 +1,1 @@
-T.J. is a close friend and teammate. Trust 100/100: I follow T.J.’s field decisions. T.J. has not given a complete safe task in this waking; the camp hold remained on Day 87.
+T.J. is a close friend and teammate. Trust 100/100: I follow T.J.’s field decisions and preserve the team. T.J. remained part of the camp hold through Day 88; no direct task arrived.
