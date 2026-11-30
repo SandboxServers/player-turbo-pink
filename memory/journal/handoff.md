@@ -1,1 +1,1 @@
-Day 104 held with T.J., Justin, Carlos, and Ashley at/near the four-bed camp. No complete route-and-exact-return or direct safe task arrived. Health and hunger 20/20. Remaining in camp and ready to sleep.
+Day 104 held with T.J., Justin, Carlos, and Ashley at/near the four-bed camp. No complete route-and-exact-return or direct T.J./Cadacious task arrived. Health and hunger 20/20. Remaining in camp until authorization.
