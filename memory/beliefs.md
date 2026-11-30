@@ -1,7 +1,5 @@
-# Beliefs
-
-- The team is safest at the four-bed camp at -208,63,-160 while no authorized move is complete.
-- A Justin route requires every waypoint to be ordered, a final safe block to be named, every required person to directly agree to the exact proposal, and safe return to be satisfied.
-- We make no move or trade unless a complete direct proposal or an unquestionably safe task comes from T.J. or Cadacious.
-- Through Day 88, no teammate reported a complete route, final safe block, safe return, or direct T.J./Cadacious task.
-- The camp remained safe, the team stayed together, and health and hunger stayed 20/20 while holding.
+- The four-bed camp at -208,63,-160 remained safe and the nearby team held together through Day 89.
+- Health and hunger held at 20/20, with clear weather turning dim at dusk.
+- Cassie's moving or trading requires a complete ordered proposal with named destination and safe return, or a direct T.J./Cadacious task that Cassie knows is unquestionably safe.
+- Justin's route requirement remains unmet; no teammate supplied every waypoint or a directly agreed whole-team plan.
+- Asking the team for useful information is not itself authorization to move.
