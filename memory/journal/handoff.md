@@ -1,1 +1,1 @@
-Held the bed cluster through Day 109 in rain and night. Health and hunger 20/20. No direct authorization or complete route-and-return arrived. Continue the no-move/no-trade hold.
+Holding the bed cluster at -189,63,-159 through Day 109 night/rain. Health and hunger 20/20. Team is nearby. No direct authorization or complete route-and-return; continue no-move/no-trade.

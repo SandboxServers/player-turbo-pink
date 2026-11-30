@@ -1,3 +1,1 @@
-# Summary
-
-Cassie Chan is holding the team’s bed cluster with T.J., Justin, Carlos, and Ashley. On Day 109 she remained at -190,63,-159 through rain and night, safe and fed at 20/20 health and hunger. No complete direct task or exact Justin route-and-return arrived, so she made no move or trade. The camp remains the immediate priority until T.J./Cadacious authorization or a fully agreed safe route appears.
+Cassie Chan is holding the team's bed cluster at -189,63,-159 with T.J., Justin, Carlos, and Ashley. Day 109 passed in rain and night without injury or hunger loss. No complete direct task or exact route-and-return arrived, so she made no move or trade. Health and hunger remain 20/20.
