@@ -1,1 +1,1 @@
-Justin is trusted 100 and close to Cassie. Through Day 87 he remained associated with the camp and reiterated that only a complete ordered dry route with every waypoint, a final safe block, and safe return could justify movement, with direct agreement from the required people.
+Justin is a close friend and teammate. Trust 100/100: I do not move on his route unless every waypoint is ordered, a final safe block is named, each required person directly agrees, and safe return is satisfied. We held camp on Day 87.

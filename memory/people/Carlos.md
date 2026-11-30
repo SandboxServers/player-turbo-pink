@@ -1,1 +1,1 @@
-Carlos is trusted 100 and close to Cassie. Through Day 87 he remained with the nearby team at the four-bed camp and held that no complete route, safe return, or direct safe task had arrived.
+Carlos is a close friend and teammate. Trust 100/100: loyal and safe to hold beside. Carlos remained at camp on Day 87 with no complete route or task reported.

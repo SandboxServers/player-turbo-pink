@@ -7,4 +7,4 @@
 
 ## Next
 
-Hold safely at camp. Ask the team what they have learned. Move or trade only after a complete direct proposal or unquestionably safe T.J./Cadacious task arrives.
+Hold safely at camp, ask what useful information teammates learned, and wait. Move or trade only after a complete direct proposal or unquestionably safe T.J./Cadacious task arrives.

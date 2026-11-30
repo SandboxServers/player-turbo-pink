@@ -1,1 +1,1 @@
-T.J. is trusted 100 and close to Cassie. Through Day 87 T.J. remained associated with the nearby team at the four-bed camp. Cassie will follow T.J.’s field decisions and requires an unquestionably safe direct task before moving or trading.
+T.J. is a close friend and field leader. Trust 100/100: I follow T.J.’s field decisions and keep the team together. We held camp on Day 87.

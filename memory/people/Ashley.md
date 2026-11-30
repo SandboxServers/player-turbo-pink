@@ -1,1 +1,1 @@
-Ashley is trusted 100 and close to Cassie. Through Day 87 she remained associated with the team at the four-bed camp; no complete route or direct safe task reached the camp.
+Ashley is a close friend and teammate. Trust 100/100: I keep Ashley safe and together at camp. Ashley was not directly observed in this waking, but remains included in the camp hold goal.
