@@ -1,3 +1,3 @@
-- Impression: called repeatedly for Cassie to come and pick beds.
+- Impression: Called repeatedly for Cassie to come and pick beds.
 - Trust: 55/100.
-- Why: The requests remained incomplete: no ordered route, final safe block, or exact return, and no direct agreement from every required teammate. I did not move or trade.
+- Why: The requests remained incomplete: no ordered route, final safe block, or exact return, and no direct agreement from every required teammate. Cassie did not move or trade. Day 108 calls did not change this assessment.
