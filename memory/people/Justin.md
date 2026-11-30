@@ -1,1 +1,1 @@
-Justin is trusted 100. He is being asked to provide a complete ordered dry-grass/dirt route, final safe block, and safe return before movement.
+Justin is trusted 100. On Day 84 he remained associated with the required route proposal. The team still awaits his complete ordered dry-grass/dirt route, every waypoint, a named final safe block, and safe return with direct agreement.

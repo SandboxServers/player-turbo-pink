@@ -1,1 +1,1 @@
-Cassie (me) held at the four-bed camp through Day 71. She remained 20/20 health and hunger, kept one bread untouched, and made no move or trade.
+Cassie (me) held safely at the four-bed camp through Day 84 with health and hunger 20/20. She made no move or trade without a complete route, return, or direct safe task.

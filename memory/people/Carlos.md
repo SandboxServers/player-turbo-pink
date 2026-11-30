@@ -1,1 +1,1 @@
-Carlos is trusted 100 and close to Cassie; he was held safely at the camp on Day 84.
+Carlos is trusted 100 and close to Cassie. He was beside the team at the four-bed camp through Day 84.

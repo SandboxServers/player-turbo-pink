@@ -1,1 +1,1 @@
-Ashley is trusted 100 and close to Cassie; she was held safely at the camp on Day 84.
+Ashley is trusted 100 and close to Cassie. She was beside the team at the four-bed camp through Day 84.

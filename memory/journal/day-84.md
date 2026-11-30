@@ -1,0 +1,1 @@
+Day 84: The team held together beside the four beds at -208,63,-160 through bright weather and a dim thunderstorm. Cassie stayed at camp with health and hunger 20/20. No complete ordered route, named final safe block, safe return, or direct T.J./Cadacious task arrived, so she made no move or trade. Cassie rested at camp and marked the night holding as complete.
