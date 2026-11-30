@@ -1,1 +1,1 @@
-Held the four-bed camp at -208,63,-157 through Day 79. Health and hunger 20/20. Team nearby; no complete dry grass/dirt route, final safe block, or direct safe order arrived. Left camp undisturbed and made no move or trade.
+Camp remains held on Day 80. Health/hunger 20/20. Rain and dim light; stay sheltered. No complete route or direct task arrived. Make no move or trade unless T.J. or Cadacious gives a safe direct order, or Justin supplies a complete ordered dry route, final safe block, and safe return plan.
