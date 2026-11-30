@@ -1,1 +1,1 @@
-Justin is trusted 100 and close to Cassie. Through Day 85 the team continued to await his complete ordered route, every waypoint, a named final safe block, and a safe return with direct agreement. No such proposal had arrived.
+Justin is trusted 100 and close to Cassie. Through Day 86 he remained associated with the camp and reiterated that only a complete ordered dry route with every waypoint, a final safe block, and safe return could justify movement, with direct agreement from the required people.
